@@ -9,10 +9,10 @@ Click the following triangular icon to open this toolbar
 
 You can create an optical device like an ideal mirror or lens using this tool menu by selecting/creating 2 points.
 
-**Note:**These optical instruments will act as ideal in nature following the reflection and refraction properties strictly without showing any spherical or chromatic aberration.
+**Note:** These optical instruments will act as ideal in nature following the reflection and refraction properties strictly without showing any spherical or chromatic aberration.
 
 
-**Note:**As soon as you add a lens a property table will open on the left hand side, you can edit the properties like show-axis, show focus, rays-color, change focal length (you can enter variable expression here as shown in below gif) by this property table.
+**Note:** As soon as you add a lens a property table will open on the left hand side, you can edit the properties like show-axis, show focus, rays-color, change focal length (you can enter variable expression here as shown in below gif) by this property table.
 
 ![Adding Ideal Devices Gif SimPHY](https://user-images.githubusercontent.com/80441425/110778927-f905c480-8288-11eb-9a6a-bd0945d84716.gif)
 
