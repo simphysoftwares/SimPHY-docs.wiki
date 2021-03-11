@@ -3,6 +3,8 @@
 Welcome to our Wiki, a place for comprehensive documentation on all the SimPHY tools and features. This wiki is community driven, and can be edited by anyone. If you find information out of date or want to add some more in-depth explanations, you are very welcome to do the necessary changes.
 
 ## Geometry Module
+You can add points, draw lines, circle, different types of conics, explicit functions, curves, view and edit their properties, add slider to interact with them,  measure distances, angles, draw locus and many other things in this module.
+
 1. [How to open Geometry tool](https://github.com/simphysoftwares/SimPHY-docs/wiki/Geometry-tool-location)
 2. [Constructing Points](https://github.com/simphysoftwares/SimPHY-docs/wiki/Constructing-Points)
 3. [Constructing Lines and segments](https://github.com/simphysoftwares/SimPHY-docs/wiki/Constructing-Lines-and-segments)
