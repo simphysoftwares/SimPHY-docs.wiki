@@ -9,6 +9,15 @@
 6. [Measuring Alternating current](https://github.com/simphysoftwares/SimPHY-docs/wiki/6.---Measuring-Alternating-Current)
 7. [Logic Gates](https://github.com/simphysoftwares/SimPHY-docs/wiki/7.---LOGIC-GATES)
 
+
+**Optics module**
+1. [How to open optics simulation tool in SimPHY](https://github.com/simphysoftwares/SimPHY-docs/wiki/How-to-open-optics-simulation-tool-in-SimPHY)
+2. [Adding Optical sources](https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-Optical-sources)
+3. [Adding Ideal Optical Devices](https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-Ideal-Optical-Devices)
+4. [How to show Images](https://github.com/simphysoftwares/SimPHY-docs/wiki/How-to-show-Images)
+5. [Creating arbitrary surface](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-arbitrary-surface)
+6. [Creating an Interactive Optics simulation:A telescope](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-an-Interactive-Optics-simulation-:-A-telescope)
+
 **Geometry module**
 1. [How to open Geometry tool](https://github.com/simphysoftwares/SimPHY-docs/wiki/Geometry-tool-location)
 2. [Constructing Points](https://github.com/simphysoftwares/SimPHY-docs/wiki/Constructing-Points)
@@ -19,3 +28,4 @@
 7. [Properties of conics](https://github.com/simphysoftwares/SimPHY-docs/wiki/Properties-of-conics)
 8. [Measuring Tool](https://github.com/simphysoftwares/SimPHY-docs/wiki/Measuring-tools)
 9. [Functions and curves ](https://github.com/simphysoftwares/SimPHY-docs/wiki/Functions-and-curves)
+
