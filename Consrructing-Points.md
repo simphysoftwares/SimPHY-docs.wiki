@@ -9,8 +9,8 @@ The following types of points can be constructed from these tools
 2. **Relative Point** - Here we can specify the parent to which the point will be bound. Whenever the parent moves this point will move along with it as if it is rigidly connected. For example if we want point B at distance 1 unit to the right of A, then we will create point B reactive to A. Here B can freely be moved but when we move A, B will also move along with it.
 
 3. **Projection point** - perpendicular projection of a point on any curve. Steps to do so can be seen in the bottom left corner of the window screen. Just follow the below steps after clicking the projection point icon.
-4. **Point dividing a line segment in k:1 **- It will give the point that divides two selected points in k:1.
-5. **Point from coordinates **-  just give the coordinates of a point and get it.
+4. **Point dividing a line segment in k:1**- It will give the point that divides two selected points in k:1.
+5. **Point from coordinates**-  just give the coordinates of a point and get it.
                                  
 Let's look at the small gif below to get a brief idea
 
