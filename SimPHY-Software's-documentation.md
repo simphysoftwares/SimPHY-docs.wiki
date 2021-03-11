@@ -1,5 +1,4 @@
-![simphy logo](https://ibb.co/P9j3kBp)
-
+![Simphy logo](https://user-images.githubusercontent.com/80441425/110777628-56991180-8287-11eb-9f4b-cf282c4d22da.png)
 Welcome to our Wiki, a place for comprehensive documentation on all the SimPHY tools and features. This wiki is community driven, and can be edited by anyone. If you find information out of date or want to add some more in-depth explanations, you are very welcome to do the necessary changes.
 
 ## Geometry Module
