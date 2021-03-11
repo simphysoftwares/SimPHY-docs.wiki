@@ -1,4 +1,5 @@
 The points are basic building blocks of almost all constructions, you can create various types of points free or dynamic following some constraint. 
+
 ![geometry-point-tool-location](https://user-images.githubusercontent.com/80441425/110761627-f9489480-8275-11eb-9716-8cb7a4f3a8a0.png)
 
 	     
@@ -17,4 +18,4 @@ Let's look at the small gif below to get a brief idea
 
 
 
-       Here C is a Free point which can be dragged anywhere in the world. But D is a point taken on the circle initially when it was created so it is always bound to move on the circle only. E is the midpoint of C and D so as we move D the position of E changes, always maintaining its constraint.
+Here C is a Free point which can be dragged anywhere in the world. But D is a point taken on the circle initially when it was created so it is always bound to move on the circle only. E is the midpoint of C and D so as we move D the position of E changes, always maintaining its constraint.
