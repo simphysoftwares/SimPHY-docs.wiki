@@ -1,6 +1,6 @@
 You can add optical devices like
 1. Convex and concave Lens
-2.Convex and concave mirror
+2. Convex and concave mirror
 3. Plane mirror
 
 Click the following triangular icon to open this toolbar
