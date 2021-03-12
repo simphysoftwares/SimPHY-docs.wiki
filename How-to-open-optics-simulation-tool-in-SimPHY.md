@@ -8,5 +8,5 @@ SimPHY 2.0 comes with a Geometrical optics simulator (pro version only) tightly 
 
 You will find the tool in the visualisation toolbar as shown below. 
 
-![Introduction Optics SimPHY](https://user-images.githubusercontent.com/80441425/110778661-a5937680-8288-11eb-9df4-a332da595f58.gif)
+![Introduction Optics SimPHY](https://user-images.githubusercontent.com/80441425/110960851-3182cc80-8375-11eb-8996-ff727a4d3ced.gif)
 
