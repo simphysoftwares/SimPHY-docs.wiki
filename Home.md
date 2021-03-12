@@ -8,6 +8,12 @@ Welcome to our Wiki, a place for comprehensive documentation on all the SimPHY t
 3. [Joints Toolbar- Rope, Distance, Spring](https://github.com/simphysoftwares/SimPHY-docs/wiki/Joints-toolbar--(-Rope,-Distance,-Spring,-joints))
 4. [Joints Toolbar - Prismatic, weld, pulley, wheel](https://github.com/simphysoftwares/SimPHY-docs/wiki/Joints-toolbar--(-Rope,-Distance,-Spring,-joints))
 
+5. Making Simulations interactive
+   a. [Adding sliders and Checkboxes](https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-sliders-and-Checkboxes)
+   b. [Using sliders](https://github.com/simphysoftwares/SimPHY-docs/wiki/Using-Sliders)
+   c. [Body property and toggle controller](https://github.com/simphysoftwares/SimPHY-docs/wiki/Body-property-and-Toggle-controller)
+   d. [Adding Fields](https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-Fields)
+
 ## Circuit Module
 You can add wires, resistors, AC DC batteries, Switches, different instruments to measure current electricity variables like Ammeter, Voltmeter, Potentiometer, Bulbs, Capacitor, Inductors, Diodes, Transformers, Logic Gates and introduce variability in their values using sliders to make them interactive, to simulate all kinds of Circuit Diagrams in SimPHY's Circuit Module.
 
