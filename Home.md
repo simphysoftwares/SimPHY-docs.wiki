@@ -21,21 +21,21 @@ Welcome to our Wiki, a place for comprehensive documentation on all the SimPHY t
 10. [Editing world UI](https://github.com/simphysoftwares/SimPHY-docs/wiki/Changing-interface,-gravity,-Showing-force-diagram)
 11. Basic Visualization Tools: 
 
-   a. [Basic Visualization: Free Body Diagram](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-visualization:-Free-body-Diagram)
+      a. [Basic Visualization: Free Body Diagram](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-visualization:-Free-body-Diagram)
 
-   b. [Basic Visualization: Tracer and Ghosting](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Tracer-and-Ghosting)
+      b. [Basic Visualization: Tracer and Ghosting](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Tracer-and-Ghosting)
 
-   c. [Basic Visualization: Camera and Graph tool](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Camera-and-Graph)
+      c. [Basic Visualization: Camera and Graph tool](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Camera-and-Graph)
 
 12. Making Simulations interactive
 
-   a. [Adding sliders and Checkboxes](https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-sliders-and-Checkboxes)
+      a. [Adding sliders and Checkboxes](https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-sliders-and-Checkboxes)
 
-   b. [Using sliders](https://github.com/simphysoftwares/SimPHY-docs/wiki/Using-Sliders)
+      b. [Using sliders](https://github.com/simphysoftwares/SimPHY-docs/wiki/Using-Sliders)
 
-   c. [Body property and toggle controller](https://github.com/simphysoftwares/SimPHY-docs/wiki/Body-property-and-Toggle-controller)
+      c. [Body property and toggle controller](https://github.com/simphysoftwares/SimPHY-docs/wiki/Body-property-and-Toggle-controller)
 
-   d. [Adding Fields](https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-Fields)
+      d. [Adding Fields](https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-Fields)
 
 ## Circuit Module
 You can add wires, resistors, AC DC batteries, Switches, different instruments to measure current electricity variables like Ammeter, Voltmeter, Potentiometer, Bulbs, Capacitor, Inductors, Diodes, Transformers, Logic Gates and introduce variability in their values using sliders to make them interactive, to simulate all kinds of Circuit Diagrams in SimPHY's Circuit Module.
