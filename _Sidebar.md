@@ -6,7 +6,6 @@
 3. [Navigation Panel and buttons](https://github.com/simphysoftwares/SimPHY-docs/wiki/Navigation-Panel-and-Buttons)
 4. [Opening Toolbar](https://github.com/simphysoftwares/SimPHY-docs/wiki/Opening-Toolbars)
 5. [Creating different bodies](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Different-Bodies)
-6. [Editing Bodies](https://github.com/simphysoftwares/SimPHY-docs/wiki/Body-Fixtures-and-slicing-tool)
 6. [Creating Joints](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Joints)
 7. [Body Properties and Grid Functioning](https://github.com/simphysoftwares/SimPHY-docs/wiki/Showing-Body-Properties-and-Grid-functioning)
 8. [Opening Object property editor](https://github.com/simphysoftwares/SimPHY-docs/wiki/Opening-Object-Property-Editor-to-edit-body-and-Joints)
@@ -30,25 +29,31 @@
 4. [Syntax for force or torque](https://github.com/simphysoftwares/SimPHY-docs/wiki/Expression-Syntax-for-force--torque:)
 5. [Field Forces](https://github.com/simphysoftwares/SimPHY-docs/wiki/Field-Forces)
 
-**Circuit Module**
-1. [Introduction and Overview](https://github.com/simphysoftwares/SimPHY-docs/wiki/1.-INTRODUCTION-AND-OVERVIEW)
-2. [Creating and Editing elements](https://github.com/simphysoftwares/SimPHY-docs/wiki/2.-----MAKING-AND-EDITING-ELEMENTS)
-3. [Using switches](https://github.com/simphysoftwares/SimPHY-docs/wiki/3.-USING-SWITCHES)
-4. [Measuring and assigning values](https://github.com/simphysoftwares/SimPHY-docs/wiki/4.-Measurement-and-assigning-values)
-5. [Potentiometer and Bulbs](https://github.com/simphysoftwares/SimPHY-docs/wiki/5.---Potentiometer-and-Bulb)
-6. [Measuring Alternating current](https://github.com/simphysoftwares/SimPHY-docs/wiki/6.---Measuring-Alternating-Current)
-7. [Logic Gates](https://github.com/simphysoftwares/SimPHY-docs/wiki/7.---LOGIC-GATES)
+<details><summary>Circuit Module</summary>
+<ul>
+<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/How-to-open-optics-simulation-tool-in-SimPHY">How to open Optic simulation tool</a></li>
+<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/1.-INTRODUCTION-AND-OVERVIEW" >Introduction and Overview</a></li>
+<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/2.-----MAKING-AND-EDITING-ELEMENTS" >Creating and editing elements</a></li>
+<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/3.-USING-SWITCHES" >Using Switches</a></li>
+<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/4.-Measurement-and-assigning-values" >Measurement-and-assigning-values</a></li>
+<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/5.---Potentiometer-and-Bulb" >Potentiometer-and-Bulb</a></li>
+<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/6.---Measuring-Alternating-Current" >PMeasuring-Alternating-Current</a></li>
+<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/7.---LOGIC-GATES" >Logic Gates</a></li>
+</ul>
+</details>
+
+<details><summary>Optics Module</summary>
+<ul>
+<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/How-to-open-optics-simulation-tool-in-SimPHY">How to open Optic simulation tool</a></li>
+<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-Optical-sources" >Adding Optical sources</a></li>
+<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-Ideal-Optical-Devices" >Adding Idea Optical devices</a></li>
+<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/How-to-show-Images" >How to view Images</a></li>
+<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-arbitrary-surface" >Creating-arbitrary-surface </a></li>
+<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-an-Interactive-Optics-simulation-:-A-telescope" >Creating-an-Interactive-Optics-simulation-:-A-telescope </a></li>
+</ul>
+</details>
 
 
-**Optics module**
-1. [How to open optics simulation tool in SimPHY](https://github.com/simphysoftwares/SimPHY-docs/wiki/How-to-open-optics-simulation-tool-in-SimPHY)
-2. [Adding Optical sources](https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-Optical-sources)
-3. [Adding Ideal Optical Devices](https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-Ideal-Optical-Devices)
-4. [How to show Images](https://github.com/simphysoftwares/SimPHY-docs/wiki/How-to-show-Images)
-5. [Creating arbitrary surface](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-arbitrary-surface)
-6. [Creating an Interactive Optics simulation:A telescope](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-an-Interactive-Optics-simulation-:-A-telescope)
-
-**Geometry module**
 <details><summary>Geometry Module</summary>
 <ul>
 <li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/Geometry-tool-location">How to open Geometry tool</a></li>
