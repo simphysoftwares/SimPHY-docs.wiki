@@ -3,6 +3,7 @@
 Welcome to our Wiki, a place for comprehensive documentation on all the SimPHY tools and features. This wiki is community driven, and can be edited by anyone. If you find information out of date or want to add some more in-depth explanations, you are very welcome to do the necessary changes.
 
 ## Getting Started With SimPHY
+SimPHY is top of the line physics simulation software. It is easy to use and can make learning a fun and engaging activity.
 1. [Introduction to SimPHY](https://github.com/simphysoftwares/SimPHY-docs/wiki/Getting-started-with-SimPHY)
 2. [Working Environment](https://github.com/simphysoftwares/SimPHY-docs/wiki/Working-Environment)
 3. [Navigation Panel and buttons](https://github.com/simphysoftwares/SimPHY-docs/wiki/Navigation-Panel-and-Buttons)
@@ -10,7 +11,7 @@ Welcome to our Wiki, a place for comprehensive documentation on all the SimPHY t
 5. [Creating different bodies](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Different-Bodies)
 6. [Editing Bodies](https://github.com/simphysoftwares/SimPHY-docs/wiki/Body-Fixtures-and-slicing-tool)
 7. [Creating Joints](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Joints)
-
+   
    a. [Joints Toolbar- Rope, Distance, Spring](https://github.com/simphysoftwares/SimPHY-docs/wiki/Joints-toolbar--(-Rope,-Distance,-Spring,-joints))
 
    b. [Joints Toolbar - Prismatic, weld, pulley, wheel](https://github.com/simphysoftwares/SimPHY-docs/wiki/Joint-toolbar-(-Prismatic-,-revolute,-weld,-pulley,-wheel))
@@ -22,11 +23,13 @@ Welcome to our Wiki, a place for comprehensive documentation on all the SimPHY t
 
 
 ## Basic Visualization Tools
+These tools help us understand the nature of interactions and results of any simulation. 
 1. [Free Body Diagram](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-visualization:-Free-body-Diagram)
 2. [Tracer and Ghosting](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Tracer-and-Ghosting)
 3. [Camera and Graph tool](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Camera-and-Graph)
 
 ## Making Simulations interactive
+To make simulations interactive Simphy is gui enabled and we can use sliders, checkbox, property controllers to play with simulation.
 1. [Adding sliders and Checkboxes](https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-sliders-and-Checkboxes)
 2. [Using sliders](https://github.com/simphysoftwares/SimPHY-docs/wiki/Using-Sliders)
 3. [Body property and toggle controller](https://github.com/simphysoftwares/SimPHY-docs/wiki/Body-property-and-Toggle-controller)
