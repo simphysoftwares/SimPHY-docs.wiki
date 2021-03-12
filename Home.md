@@ -10,16 +10,12 @@ SimPHY is top of the line physics simulation software. It is easy to use and can
 4. [Opening Toolbar](https://github.com/simphysoftwares/SimPHY-docs/wiki/Opening-Toolbars)
 5. [Creating different bodies](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Different-Bodies)
 6. [Editing Bodies](https://github.com/simphysoftwares/SimPHY-docs/wiki/Body-Fixtures-and-slicing-tool)
-7. [Creating Joints](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Joints)
-   
-   a. [Joints Toolbar- Rope, Distance, Spring](https://github.com/simphysoftwares/SimPHY-docs/wiki/Joints-toolbar--(-Rope,-Distance,-Spring,-joints))
-
-   b. [Joints Toolbar - Prismatic, weld, pulley, wheel](https://github.com/simphysoftwares/SimPHY-docs/wiki/Joint-toolbar-(-Prismatic-,-revolute,-weld,-pulley,-wheel))
-
-8. [Body Properties and Grid Functioning](https://github.com/simphysoftwares/SimPHY-docs/wiki/Showing-Body-Properties-and-Grid-functioning)
-9. [Opening Object property editor](https://github.com/simphysoftwares/SimPHY-docs/wiki/Opening-Object-Property-Editor-to-edit-body-and-Joints)
-10. [Creating First simulation](https://github.com/simphysoftwares/SimPHY-docs/wiki/Create-your-first-simulation)
-11. [Editing world UI](https://github.com/simphysoftwares/SimPHY-docs/wiki/Changing-interface,-gravity,-Showing-force-diagram)
+7. [Creating Basic Joints](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Basic-Joints)
+8. [Creating Misc Joints](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Misc-Joints)
+9. [Body Properties and Grid Functioning](https://github.com/simphysoftwares/SimPHY-docs/wiki/Showing-Body-Properties-and-Grid-functioning)
+10. [Opening Object property editor](https://github.com/simphysoftwares/SimPHY-docs/wiki/Opening-Object-Property-Editor-to-edit-body-and-Joints)
+11. [Creating First simulation](https://github.com/simphysoftwares/SimPHY-docs/wiki/Create-your-first-simulation)
+12. [Editing world UI](https://github.com/simphysoftwares/SimPHY-docs/wiki/Changing-interface,-gravity,-Showing-force-diagram)
 
 
 ## Basic Visualization Tools
