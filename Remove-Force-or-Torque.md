@@ -1,2 +1,0 @@
-To remove force/torque right click on force node in simulation panel and click remove to remove force from simulation. 
-Note that you can remove all forces and torques on the body by clicking Reset>>Reset forces/torque  in the body context menu opened by right clicking on the body.  
