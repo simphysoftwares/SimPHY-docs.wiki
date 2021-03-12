@@ -25,7 +25,7 @@ Classical Rigid Body Mechanics: Students generally have difficulty in visualizin
 
  10. **Current Electricity (Sim Circuit)**
 
-![Circuits Demo](https://github.com/simphysoftwares/SimPHY-docs/blob/main/Getting%20started/circuit-demo.gif)
+          ![Circuits Demo](https://github.com/simphysoftwares/SimPHY-docs/blob/main/Getting%20started/circuit-demo.gif)
 
  11. **Optics**
 ![Optics Demo](https://github.com/simphysoftwares/SimPHY-docs/blob/main/Getting%20started/optics%20-demo.gif)
