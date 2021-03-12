@@ -14,7 +14,6 @@
 11. [Basic Visualisation: Free Body Diagram](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-visualization:-Free-body-Diagram)
 12. [Basic Visualisation: Tracer and Ghosting](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Tracer-and-Ghosting)
 13. [Basic Visualisation: Camera and Graph tool](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Camera-and-Graph)
-14. [The Features of SimPHY](https://github.com/simphysoftwares/SimPHY-docs/wiki/The-features-of-SimPhy)
 
 **Circuit Module**
 1. [Introduction and Overview](https://github.com/simphysoftwares/SimPHY-docs/wiki/1.-INTRODUCTION-AND-OVERVIEW)
