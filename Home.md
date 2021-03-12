@@ -30,8 +30,11 @@ Welcome to our Wiki, a place for comprehensive documentation on all the SimPHY t
 4. Making Simulations interactive
 
    a. [Adding sliders and Checkboxes](https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-sliders-and-Checkboxes)
+
    b. [Using sliders](https://github.com/simphysoftwares/SimPHY-docs/wiki/Using-Sliders)
+
    c. [Body property and toggle controller](https://github.com/simphysoftwares/SimPHY-docs/wiki/Body-property-and-Toggle-controller)
+
    d. [Adding Fields](https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-Fields)
 
 ## Circuit Module
