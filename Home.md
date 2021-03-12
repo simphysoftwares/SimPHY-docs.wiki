@@ -2,6 +2,12 @@
 
 Welcome to our Wiki, a place for comprehensive documentation on all the SimPHY tools and features. This wiki is community driven, and can be edited by anyone. If you find information out of date or want to add some more in-depth explanations, you are very welcome to do the necessary changes.
 
+## Mechanics Module
+
+2. [Body Fixtures](https://github.com/simphysoftwares/SimPHY-docs/wiki/Body-Fixtures-and-slicing-tool)
+3. [Joints Toolbar- Rope, Distance, Spring](https://github.com/simphysoftwares/SimPHY-docs/wiki/Joints-toolbar--(-Rope,-Distance,-Spring,-joints))
+4. [Joints Toolbar - Prismatic, weld, pulley, wheel](https://github.com/simphysoftwares/SimPHY-docs/wiki/Joints-toolbar--(-Rope,-Distance,-Spring,-joints))
+
 ## Circuit Module
 You can add wires, resistors, AC DC batteries, Switches, different instruments to measure current electricity variables like Ammeter, Voltmeter, Potentiometer, Bulbs, Capacitor, Inductors, Diodes, Transformers, Logic Gates and introduce variability in their values using sliders to make them interactive, to simulate all kinds of Circuit Diagrams in SimPHY's Circuit Module.
 
