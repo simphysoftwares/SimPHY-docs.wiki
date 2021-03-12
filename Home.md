@@ -24,19 +24,19 @@ Welcome to our Wiki, a place for comprehensive documentation on all the SimPHY t
 
 ## Basic Visualization Tools
 
-1.[Free Body Diagram](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-visualization:-Free-body-Diagram)
+1. [Free Body Diagram](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-visualization:-Free-body-Diagram)
 
-2.[Tracer and Ghosting](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Tracer-and-Ghosting)
+2. [Tracer and Ghosting](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Tracer-and-Ghosting)
 
-3.[Camera and Graph tool](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Camera-and-Graph)
+3. [Camera and Graph tool](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Camera-and-Graph)
 
 ## Making Simulations interactive
 
-1.[Adding sliders and Checkboxes](https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-sliders-and-Checkboxes)
+1. [Adding sliders and Checkboxes](https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-sliders-and-Checkboxes)
 
-2.[Using sliders](https://github.com/simphysoftwares/SimPHY-docs/wiki/Using-Sliders)
+2. [Using sliders](https://github.com/simphysoftwares/SimPHY-docs/wiki/Using-Sliders)
 
-3.[Body property and toggle controller](https://github.com/simphysoftwares/SimPHY-docs/wiki/Body-property-and-Toggle-controller)
+3. [Body property and toggle controller](https://github.com/simphysoftwares/SimPHY-docs/wiki/Body-property-and-Toggle-controller)
 
 
 ## Adding Forces and Fields
