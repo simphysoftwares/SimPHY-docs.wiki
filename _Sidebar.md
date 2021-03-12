@@ -48,13 +48,18 @@
 6. [Creating an Interactive Optics simulation:A telescope](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-an-Interactive-Optics-simulation-:-A-telescope)
 
 **Geometry module**
-1. [How to open Geometry tool](https://github.com/simphysoftwares/SimPHY-docs/wiki/Geometry-tool-location)
-2. [Constructing Points](https://github.com/simphysoftwares/SimPHY-docs/wiki/Constructing-Points)
-3. [Constructing Lines and segments](https://github.com/simphysoftwares/SimPHY-docs/wiki/Constructing-Lines-and-segments)
-4. [Constructing Vectors](https://github.com/simphysoftwares/SimPHY-docs/wiki/Constructing-Vectors)
-5. [Constructing Circles](https://github.com/simphysoftwares/SimPHY-docs/wiki/Constructing-Circles)
-6. [Constructing Conics](https://github.com/simphysoftwares/SimPHY-docs/wiki/Constructing-Conics)
-7. [Properties of conics](https://github.com/simphysoftwares/SimPHY-docs/wiki/Properties-of-conics)
-8. [Measuring Tool](https://github.com/simphysoftwares/SimPHY-docs/wiki/Measuring-tools)
-9. [Functions and curves ](https://github.com/simphysoftwares/SimPHY-docs/wiki/Functions-and-curves)
+<details><summary>Geometry Module</summary>
+<ul>
+<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/Geometry-tool-location">How to open Geometry tool</a></li>
+<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/Constructing-Points" >Constructing Points </a></li>
+<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/Constructing-Lines-and-segments" >Constructing Lines and segments</a></li>
+<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/Constructing-Vectors" >Constructing Vectors</a></li>
+<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/Constructing-Circles" >Constructing Circles </a></li>
+<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/Constructing-Conics" >Constructing Conics </a></li>
+<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/Properties-of-conics" >Properties of Conics</a></li>
+<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/Measuring-tools" >Measuring Tools</a></li>
+<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/Functions-and-curves" >Functions and Curves</a></li>
+</ul>
+</details>
+
 
