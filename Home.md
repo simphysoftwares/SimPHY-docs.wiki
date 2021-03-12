@@ -2,7 +2,8 @@
 
 Welcome to our Wiki, a place for comprehensive documentation on all the SimPHY tools and features. This wiki is community driven, and can be edited by anyone. If you find information out of date or want to add some more in-depth explanations, you are very welcome to do the necessary changes.
 
-**Getting Started With SimPHY**
+## Getting Started With SimPHY
+
 1. [Introduction to SimPHY](https://github.com/simphysoftwares/SimPHY-docs/wiki/Getting-started-with-SimPHY)
 2. [Working Environment](https://github.com/simphysoftwares/SimPHY-docs/wiki/Working-Environment)
 3. [Navigation Panel and buttons](https://github.com/simphysoftwares/SimPHY-docs/wiki/Navigation-Panel-and-Buttons)
@@ -19,23 +20,34 @@ Welcome to our Wiki, a place for comprehensive documentation on all the SimPHY t
 8. [Opening Object property editor](https://github.com/simphysoftwares/SimPHY-docs/wiki/Opening-Object-Property-Editor-to-edit-body-and-Joints)
 9. [Creating First simulation](https://github.com/simphysoftwares/SimPHY-docs/wiki/Create-your-first-simulation)
 10. [Editing world UI](https://github.com/simphysoftwares/SimPHY-docs/wiki/Changing-interface,-gravity,-Showing-force-diagram)
-11. Basic Visualization Tools: 
 
-      a. [Basic Visualization: Free Body Diagram](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-visualization:-Free-body-Diagram)
 
-      b. [Basic Visualization: Tracer and Ghosting](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Tracer-and-Ghosting)
+## Basic Visualization Tools
 
-      c. [Basic Visualization: Camera and Graph tool](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Camera-and-Graph)
+1.[Free Body Diagram](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-visualization:-Free-body-Diagram)
 
-12. Making Simulations interactive
+2.[Tracer and Ghosting](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Tracer-and-Ghosting)
 
-      a. [Adding sliders and Checkboxes](https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-sliders-and-Checkboxes)
+3.[Camera and Graph tool](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Camera-and-Graph)
 
-      b. [Using sliders](https://github.com/simphysoftwares/SimPHY-docs/wiki/Using-Sliders)
+## Making Simulations interactive
 
-      c. [Body property and toggle controller](https://github.com/simphysoftwares/SimPHY-docs/wiki/Body-property-and-Toggle-controller)
+1.[Adding sliders and Checkboxes](https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-sliders-and-Checkboxes)
 
-      d. [Adding Fields](https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-Fields)
+2.[Using sliders](https://github.com/simphysoftwares/SimPHY-docs/wiki/Using-Sliders)
+
+3.[Body property and toggle controller](https://github.com/simphysoftwares/SimPHY-docs/wiki/Body-property-and-Toggle-controller)
+
+
+## Adding Forces and Fields
+Sometimes built in tools are not enough to simulate motion, for example to simulate harmonic oscillator with damping or to simulate forces oscillation, where we need external sinusoidal variable force. This can be achieved by applying a variable force on the body.
+
+1. [How to apply Force](https://github.com/simphysoftwares/SimPHY-docs/wiki/How-to-apply-force:)
+2. [Point of Application of force](https://github.com/simphysoftwares/SimPHY-docs/wiki/Point-of-application-of-force)
+3. [Apply torque and Remove force or torque](https://github.com/simphysoftwares/SimPHY-docs/wiki/Apply-torque-and-Remove-force-or-torque)
+4. [Syntax for force or torque](https://github.com/simphysoftwares/SimPHY-docs/wiki/Expression-Syntax-for-force--torque:)
+5. [Field Forces](https://github.com/simphysoftwares/SimPHY-docs/wiki/Field-Forces)
+
 
 ## Circuit Module
 You can add wires, resistors, AC DC batteries, Switches, different instruments to measure current electricity variables like Ammeter, Voltmeter, Potentiometer, Bulbs, Capacitor, Inductors, Diodes, Transformers, Logic Gates and introduce variability in their values using sliders to make them interactive, to simulate all kinds of Circuit Diagrams in SimPHY's Circuit Module.
