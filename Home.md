@@ -8,8 +8,8 @@ Welcome to our Wiki, a place for comprehensive documentation on all the SimPHY t
 3. [Navigation Panel and buttons](https://github.com/simphysoftwares/SimPHY-docs/wiki/Navigation-Panel-and-Buttons)
 4. [Opening Toolbar](https://github.com/simphysoftwares/SimPHY-docs/wiki/Opening-Toolbars)
 5. [Creating different bodies](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Different-Bodies)
-   a. [Body Fixtures](https://github.com/simphysoftwares/SimPHY-docs/wiki/Body-Fixtures-and-slicing-tool)
-6. [Creating Joints](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Joints)
+6. [Editing Bodies](https://github.com/simphysoftwares/SimPHY-docs/wiki/Body-Fixtures-and-slicing-tool)
+7. [Creating Joints](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Joints)
 
    a. [Joints Toolbar- Rope, Distance, Spring](https://github.com/simphysoftwares/SimPHY-docs/wiki/Joints-toolbar--(-Rope,-Distance,-Spring,-joints))
 
