@@ -1,5 +1,21 @@
 ### Table of Contents
 
+**Getting Started With SimPHY**
+1. [Introduction to SimPHY](https://github.com/simphysoftwares/SimPHY-docs/wiki/Getting-started-with-SimPHY)
+2. [Working Environment](https://github.com/simphysoftwares/SimPHY-docs/wiki/Working-Environment)
+3. [Navigation Panel and buttons](https://github.com/simphysoftwares/SimPHY-docs/wiki/Navigation-Panel-and-Buttons)
+4. [Opening Toolbar](https://github.com/simphysoftwares/SimPHY-docs/wiki/Opening-Toolbars)
+5. [Creating different bodies](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Different-Bodies)
+6. [Creating Joints](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Joints)
+7. [Body Properties and Grid Functioning](https://github.com/simphysoftwares/SimPHY-docs/wiki/Showing-Body-Properties-and-Grid-functioning)
+8. [Opening Object property editor](https://github.com/simphysoftwares/SimPHY-docs/wiki/Opening-Object-Property-Editor-to-edit-body-and-Joints)
+9. [Creating First simulation](https://github.com/simphysoftwares/SimPHY-docs/wiki/Create-your-first-simulation)
+10. [Editing world UI](https://github.com/simphysoftwares/SimPHY-docs/wiki/Changing-interface,-gravity,-Showing-force-diagram)
+11. [Basic Visualisation: Free Body Diagram](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-visualization:-Free-body-Diagram)
+12. [Basic Visualisation: Tracer and Ghosting](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Tracer-and-Ghosting)
+13. [Basic Visualisation: Camera and Graph tool](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Camera-and-Graph)
+14. [The Features of SimPHY](https://github.com/simphysoftwares/SimPHY-docs/wiki/The-features-of-SimPhy)
+
 **Circuit Module**
 1. [Introduction and Overview](https://github.com/simphysoftwares/SimPHY-docs/wiki/1.-INTRODUCTION-AND-OVERVIEW)
 2. [Creating and Editing elements](https://github.com/simphysoftwares/SimPHY-docs/wiki/2.-----MAKING-AND-EDITING-ELEMENTS)
