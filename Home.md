@@ -3,7 +3,6 @@
 Welcome to our Wiki, a place for comprehensive documentation on all the SimPHY tools and features. This wiki is community driven, and can be edited by anyone. If you find information out of date or want to add some more in-depth explanations, you are very welcome to do the necessary changes.
 
 ## Getting Started With SimPHY
-
 1. [Introduction to SimPHY](https://github.com/simphysoftwares/SimPHY-docs/wiki/Getting-started-with-SimPHY)
 2. [Working Environment](https://github.com/simphysoftwares/SimPHY-docs/wiki/Working-Environment)
 3. [Navigation Panel and buttons](https://github.com/simphysoftwares/SimPHY-docs/wiki/Navigation-Panel-and-Buttons)
@@ -16,26 +15,20 @@ Welcome to our Wiki, a place for comprehensive documentation on all the SimPHY t
 
    b. [Joints Toolbar - Prismatic, weld, pulley, wheel](https://github.com/simphysoftwares/SimPHY-docs/wiki/Joint-toolbar-(-Prismatic-,-revolute,-weld,-pulley,-wheel))
 
-7. [Body Properties and Grid Functioning](https://github.com/simphysoftwares/SimPHY-docs/wiki/Showing-Body-Properties-and-Grid-functioning)
-8. [Opening Object property editor](https://github.com/simphysoftwares/SimPHY-docs/wiki/Opening-Object-Property-Editor-to-edit-body-and-Joints)
-9. [Creating First simulation](https://github.com/simphysoftwares/SimPHY-docs/wiki/Create-your-first-simulation)
-10. [Editing world UI](https://github.com/simphysoftwares/SimPHY-docs/wiki/Changing-interface,-gravity,-Showing-force-diagram)
+8. [Body Properties and Grid Functioning](https://github.com/simphysoftwares/SimPHY-docs/wiki/Showing-Body-Properties-and-Grid-functioning)
+9. [Opening Object property editor](https://github.com/simphysoftwares/SimPHY-docs/wiki/Opening-Object-Property-Editor-to-edit-body-and-Joints)
+10. [Creating First simulation](https://github.com/simphysoftwares/SimPHY-docs/wiki/Create-your-first-simulation)
+11. [Editing world UI](https://github.com/simphysoftwares/SimPHY-docs/wiki/Changing-interface,-gravity,-Showing-force-diagram)
 
 
 ## Basic Visualization Tools
-
 1. [Free Body Diagram](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-visualization:-Free-body-Diagram)
-
 2. [Tracer and Ghosting](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Tracer-and-Ghosting)
-
 3. [Camera and Graph tool](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Camera-and-Graph)
 
 ## Making Simulations interactive
-
 1. [Adding sliders and Checkboxes](https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-sliders-and-Checkboxes)
-
 2. [Using sliders](https://github.com/simphysoftwares/SimPHY-docs/wiki/Using-Sliders)
-
 3. [Body property and toggle controller](https://github.com/simphysoftwares/SimPHY-docs/wiki/Body-property-and-Toggle-controller)
 
 
