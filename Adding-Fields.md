@@ -1,0 +1,2 @@
+You can add fields as shown in the GIF or by right clicking in the working area and then selecting world settings then choosing  Field and then choose Add EM/Buoyancy Field.
+![Adding fields](https://github.com/simphysoftwares/SimPHY-docs/blob/main/MAking%20simulation%20interactive/8-%20adding%20fields.gif)
