@@ -11,9 +11,23 @@
 8. [Opening Object property editor](https://github.com/simphysoftwares/SimPHY-docs/wiki/Opening-Object-Property-Editor-to-edit-body-and-Joints)
 9. [Creating First simulation](https://github.com/simphysoftwares/SimPHY-docs/wiki/Create-your-first-simulation)
 10. [Editing world UI](https://github.com/simphysoftwares/SimPHY-docs/wiki/Changing-interface,-gravity,-Showing-force-diagram)
-11. [Basic Visualisation: Free Body Diagram](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-visualization:-Free-body-Diagram)
-12. [Basic Visualisation: Tracer and Ghosting](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Tracer-and-Ghosting)
-13. [Basic Visualisation: Camera and Graph tool](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Camera-and-Graph)
+
+**Basic Visualisation**
+1. [Basic Visualisation: Free Body Diagram](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-visualization:-Free-body-Diagram)
+2. [Basic Visualisation: Tracer and Ghosting](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Tracer-and-Ghosting)
+3. [Basic Visualisation: Camera and Graph tool](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Camera-and-Graph)
+
+**Making Simulations Interactive**
+1. [Adding sliders and checkbox](https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-sliders-and-Checkboxes)
+2. [Using Slider](https://github.com/simphysoftwares/SimPHY-docs/wiki/Using-Sliders)
+3. [Body property and toggle controller](https://github.com/simphysoftwares/SimPHY-docs/wiki/Body-property-and-Toggle-controller)
+
+**Adding Forces and Fields**
+1. [How to apply Force](https://github.com/simphysoftwares/SimPHY-docs/wiki/How-to-apply-force:)
+2. [Point of Application of Force](https://github.com/simphysoftwares/SimPHY-docs/wiki/Point-of-application-of-force)
+3. [Apply torque and Remove force or torque](https://github.com/simphysoftwares/SimPHY-docs/wiki/Apply-torque-and-Remove-force-or-torque)
+4. [Syntax for force or torque](https://github.com/simphysoftwares/SimPHY-docs/wiki/Expression-Syntax-for-force--torque:)
+5. [Field Forces](https://github.com/simphysoftwares/SimPHY-docs/wiki/Field-Forces)
 
 **Circuit Module**
 1. [Introduction and Overview](https://github.com/simphysoftwares/SimPHY-docs/wiki/1.-INTRODUCTION-AND-OVERVIEW)
