@@ -17,5 +17,7 @@ Force given to block is sin(x)i+ej. The corresponding motion can be analyzed or 
 
 ![Example input](https://user-images.githubusercontent.com/80441425/110942725-39844180-8360-11eb-82c0-340f10bcf70f.gif)
 
-Similarly, in order to simulate harmonic oscillation along the x axis with force constant k and damping coefficient b on the body, set force's x component as k*x-b*v_x and forces's y component as 0. F= (k*x-b*v_x)i (also make sure either gravity is zero or object is placed on smooth platform)
+Similarly, in order to simulate harmonic oscillation along the x axis with force constant k and damping coefficient b on the body, set force's x component as k*x-b *v_x and forces's y component as 0. 
+
+F= (k*x-b *v_x)i (also make sure either gravity is zero or object is placed on smooth platform)
 
