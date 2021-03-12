@@ -12,9 +12,13 @@ You can edit the basic body properties like mass, velocity etc in the Property P
 To control body’s motion in particular way, we can use 5 kind of Mass Type in Property Panel as follow,
 
 **Normal:** The body's linear and angular velocity will be affected by interactions with other bodies.
+
 **Infinite:** The body's linear and angular velocity are not affected by interactions.
+
 **Fixed Linear Velocity:** The body's linear velocity remains unaffected.
-**Fixed Angular Velocity:** The body's angular velocity remains unaffected.     
+
+**Fixed Angular Velocity:** The body's angular velocity remains unaffected.  
+   
 **X-motion/Y-motion only:** The body moves only in X direction or Y direction only.
 
 ![Object property editor](https://user-images.githubusercontent.com/80441425/110934341-e4423300-8353-11eb-959c-c171203c4a6c.gif)
