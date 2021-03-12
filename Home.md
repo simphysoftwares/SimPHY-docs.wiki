@@ -34,7 +34,7 @@ To make simulations interactive Simphy is gui enabled and we can use sliders, ch
 ## Adding Forces and Fields
 Sometimes built in tools are not enough to simulate motion, for example to simulate harmonic oscillator with damping or to simulate forces oscillation, where we need external sinusoidal variable force. This can be achieved by applying a variable force on the body.
 
-1. [How to apply Force](https://github.com/simphysoftwares/SimPHY-docs/wiki/How-to-apply-force:)
+1. [How to apply Force](https://github.com/simphysoftwares/SimPHY-docs/wiki/How-to-apply-force)
 2. [Point of Application of force](https://github.com/simphysoftwares/SimPHY-docs/wiki/Point-of-application-of-force)
 3. [Apply torque and Remove force or torque](https://github.com/simphysoftwares/SimPHY-docs/wiki/Apply-torque-and-Remove-force-or-torque)
 4. [Syntax for force or torque](https://github.com/simphysoftwares/SimPHY-docs/wiki/Expression-Syntax-for-force--torque:)
