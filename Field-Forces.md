@@ -12,6 +12,9 @@ SimPhy supports setting up of various fields other than gravity. To set up field
 
 ![Fields](https://user-images.githubusercontent.com/80441425/110942951-908a1680-8360-11eb-9a73-c7ad2a6e3e76.png)
 
+You can add fields as shown in the GIF or by right clicking in the working area and then selecting world settings then choosing  Field and then choose Add EM/Buoyancy Field.
+![Adding fields](https://github.com/simphysoftwares/SimPHY-docs/blob/main/MAking%20simulation%20interactive/8-%20adding%20fields.gif)
+
 **Gravity:** The default gravity is 9.8 m/s2 pointing in the negative y direction. You can set the Gravity Scale  or Gravity factor (with default value 1) of individual objects to experience different gravity and behave differently in the Property Panel. 
 
 The gravitational force on an object is calculated as Force = mass x gravity x Gravity Scale
