@@ -25,7 +25,7 @@ Welcome to our Wiki, a place for comprehensive documentation on all the SimPHY t
 
 1. [Body Fixtures](https://github.com/simphysoftwares/SimPHY-docs/wiki/Body-Fixtures-and-slicing-tool)
 2. [Joints Toolbar- Rope, Distance, Spring](https://github.com/simphysoftwares/SimPHY-docs/wiki/Joints-toolbar--(-Rope,-Distance,-Spring,-joints))
-3. [Joints Toolbar - Prismatic, weld, pulley, wheel](https://github.com/simphysoftwares/SimPHY-docs/wiki/Joints-toolbar--(-Rope,-Distance,-Spring,-joints))
+3. [Joints Toolbar - Prismatic, weld, pulley, wheel](https://github.com/simphysoftwares/SimPHY-docs/wiki/Joint-toolbar-(-Prismatic-,-revolute,-weld,-pulley,-wheel))
 
 4. Making Simulations interactive
 
