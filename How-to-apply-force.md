@@ -1,6 +1,5 @@
 
 
-Sometimes built in tools are not enough to simulate motion, for example to simulate harmonic oscillator with damping or to simulate forces oscillation, where we need external sinusoidal variable force. This can be achieved by applying a variable force on the body.
 
 
 * If you want to apply **constant force** on a body click on the Force vector icon in the visualization toolbar. Then you can apply any Force vector on the body by dragging the mouse from the point of application on the body (tail of F) to the head of F where the mouse ends it. See the gif to get it right.
