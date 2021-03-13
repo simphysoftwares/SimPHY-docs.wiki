@@ -32,7 +32,6 @@
 
 <details><summary>Circuit Module</summary>
 <ul>
-<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/How-to-open-optics-simulation-tool-in-SimPHY">How to open Optic simulation tool</a></li>
 <li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/1.-INTRODUCTION-AND-OVERVIEW" >Introduction and Overview</a></li>
 <li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/2.-----MAKING-AND-EDITING-ELEMENTS" >Creating and editing elements</a></li>
 <li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/3.-USING-SWITCHES" >Using Switches</a></li>
