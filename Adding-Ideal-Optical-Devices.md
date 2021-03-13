@@ -14,7 +14,7 @@ You can create an optical device like an ideal mirror or lens using this tool me
 
 **Note:** As soon as you add a lens a property table will open on the left hand side, you can edit the properties like show-axis, show focus, rays-color, change focal length (you can enter variable expression here as shown in below gif) by this property table.
 
-![Adding Ideal Devices Gif SimPHY](https://user-images.githubusercontent.com/80441425/110778927-f905c480-8288-11eb-9a6a-bd0945d84716.gif)
+![Adding Ideal Devices Gif SimPHY](https://user-images.githubusercontent.com/80441425/111022307-fecde800-83f7-11eb-9a8b-568f2106d082.gif)
 
 
 **Note:** if you want a concave mirror just make the focal length negative.In the same manner you can add ideal mirrors too.
