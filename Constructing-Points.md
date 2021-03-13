@@ -1,6 +1,6 @@
 The points are basic building blocks of almost all constructions, you can create various types of points free or dynamic following some constraint. 
 
-![geometry-point-tool-location](https://user-images.githubusercontent.com/80441425/110761627-f9489480-8275-11eb-9716-8cb7a4f3a8a0.png)
+![geometry-point-tool-location](https://user-images.githubusercontent.com/80441425/111023781-ef9f6800-8400-11eb-87cd-05fb82572385.png)
 
 	     
 The following types of points can be constructed from these tools
