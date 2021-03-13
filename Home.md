@@ -4,7 +4,7 @@ Welcome to our Wiki, a place for comprehensive documentation on all the SimPHY t
 
 ## Getting Started With SimPHY
 SimPHY is top of the line physics simulation software. It is easy to use and can make learning a fun and engaging activity.
-1. [Introduction to SimPHY](https://github.com/simphysoftwares/SimPHY-docs/wiki/Getting-started-with-SimPHY)
+1. [Introduction to SimPHY](https://github.com/simphysoftwares/SimPHY-docs/wiki/Introduction-to-SimPHY)
 2. [Working Environment](https://github.com/simphysoftwares/SimPHY-docs/wiki/Working-Environment)
 3. [Navigation Panel and buttons](https://github.com/simphysoftwares/SimPHY-docs/wiki/Navigation-Panel-and-Buttons)
 4. [Opening Toolbar](https://github.com/simphysoftwares/SimPHY-docs/wiki/Opening-Toolbars)
