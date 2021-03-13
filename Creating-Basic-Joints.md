@@ -16,4 +16,4 @@ To create joints open the joint toolbar and then select any joint you want to at
 **Spring Joint:** The spring acts like a piece of elastic that tries to pull the two anchor points together to the exact same position.
  See the below gif to understand end points of Joints and difference between Rope and Distance Joint.   
 
-![joints demo](https://github.com/simphysoftwares/SimPHY-docs/blob/main/Joints/6-%20Distance%20joint%20rope%20spring%20.gif)
+![joints demo](https://user-images.githubusercontent.com/80441425/111023110-1b205380-83fd-11eb-9fc7-beb0f13f5991.gif)
