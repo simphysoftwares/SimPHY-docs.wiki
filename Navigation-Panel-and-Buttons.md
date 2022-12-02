@@ -1,4 +1,4 @@
-![Navigation Panel](https://github.com/simphysoftwares/SimPHY-docs/blob/main/Getting%20started/Navigation%20Panel.png)
+
 You can use keyboard as well as mouse as an input to create and interact with simulation. Mouse/ touch offers an extremely easy way to interact with simulation, while the keyboard makes the process faster and reduces efforts in creating simulation.
      
  Using mouse as input: With Simphy you can use a mouse or touch as an input. long press in touch screen enabled monitor behaves as right click in mouse. Main tasks performed by mouse are
@@ -14,7 +14,12 @@ You can use keyboard as well as mouse as an input to create and interact with si
 
 At the central bottom of canvas Simphy has this navigation panel to run the simulations. These are
 
-![Navigation Panel](https://github.com/simphysoftwares/SimPHY-docs/blob/main/Getting%20started/Navigation%20Panel.png)
+
+
+
+
+
+![Navigation Panel](https://user-images.githubusercontent.com/117996068/205260595-5930eeae-48f7-4c2b-b65b-2f971b691f82.png)
 
 
 
@@ -26,16 +31,29 @@ At the central bottom of canvas Simphy has this navigation panel to run the simu
 6. Step simulation button: If we keep this button pressed by mouse, the simulation runs slowly and smoothly so that we can gather information even if the simulation is too fast. It is very useful button to visualize and explain what is happening.
 Also we can change simulation speed with the help of a slider just above this panel which controls the speed at which simulation renders itself on canvas.
 
-![Draggable Speed Controller](https://github.com/simphysoftwares/SimPHY-docs/blob/main/Getting%20started/step%20simulation.png)
+
+
+
+
+![Speedcontroller](https://user-images.githubusercontent.com/117996068/205260910-f29ad763-781b-49bc-a3a0-4163e1cff29b.png)
+
+
+
 
 7. Paint/Pen tool: To write, paint, rub and brush on canvas. When clicked it opens up small toolbar as shown
 
-![Pen tool](https://github.com/simphysoftwares/SimPHY-docs/blob/main/Getting%20started/write%20%20over%20widgeet.png)
 
 
-See the below Gif to get idea about this panel
 
-![Navigation Panel](https://github.com/simphysoftwares/SimPHY-docs/blob/main/Getting%20started/pen%20tool.gif)
+![Paint toolbar](https://user-images.githubusercontent.com/117996068/205260982-4758391a-25b5-42ee-b0b5-ee175c582ce4.png)
+
+
+
+See the below video to get idea about this panel
+
+![](https://user-images.githubusercontent.com/117996068/205261382-e5b90caf-45ed-4e13-9b9c-360fab5188ba.mp4)
+
+
 
 **Keyboard Controls and Shortcuts**
 
