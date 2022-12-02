@@ -13,6 +13,7 @@ You will find the tool in the visualisation toolbar as shown below.
 
 
 ![](https://github.com/simphysoftwares/SimPHY-docs/blob/main/Geometry/circle-tool-location.png)
+![](https://user-images.githubusercontent.com/80441425/110766376-192e8700-827b-11eb-89d0-7812e7a09f12.png)
 
 
 
