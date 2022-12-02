@@ -12,6 +12,6 @@ You will find the tool in the visualisation toolbar as shown below.
 ![optics Module](https://user-images.githubusercontent.com/117996068/205258400-ee3533fa-58c6-4129-a381-67e2d9db7ca9.png)
 
 
-https://user-images.githubusercontent.com/117996068/205258483-8cbc99a5-0f0a-4e2a-8594-91a8d31bbe13.mp4
+![](https://user-images.githubusercontent.com/117996068/205258483-8cbc99a5-0f0a-4e2a-8594-91a8d31bbe13.mp4)
 
 
