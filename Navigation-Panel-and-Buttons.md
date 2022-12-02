@@ -13,7 +13,7 @@ You can use keyboard as well as mouse as an input to create and interact with si
 
 At the central bottom of canvas Simphy has this navigation panel to run the simulations. These are
 
-![Navigation Panel](https://github.com/simphysoftwares/SimPHY-docs/blob/main/Getting%20started/navigation%20panel.png)
+![Navigation Panel](https://github.com/simphysoftwares/SimPHY-docs/blob/main/Getting%20started/Navigation%20Panel.png)
 
 
 
