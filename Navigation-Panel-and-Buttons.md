@@ -1,3 +1,4 @@
+[Navigation Panel](https://github.com/simphysoftwares/SimPHY-docs/issues/43#issue-1472476395)
 You can use keyboard as well as mouse as an input to create and interact with simulation. Mouse/ touch offers an extremely easy way to interact with simulation, while the keyboard makes the process faster and reduces efforts in creating simulation.
      
  Using mouse as input: With Simphy you can use a mouse or touch as an input. long press in touch screen enabled monitor behaves as right click in mouse. Main tasks performed by mouse are
