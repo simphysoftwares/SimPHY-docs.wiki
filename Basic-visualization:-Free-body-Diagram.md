@@ -3,6 +3,8 @@ Free Body Diagram (FBD) or Force diagram for an object or a system of masses is 
 ![Basic Visualization](https://github.com/simphysoftwares/SimPHY-docs/blob/main/Getting%20started/Basic%20visualization.gif)
 https://github.com/simphysoftwares/SimPHY-docs/blob/main/Getting%20started/BAsic%20visualization/FBD.gif
 
+![Circuit](https://github.com/simphysoftwares/SimPHY-docs/blob/main/Getting%20started/BAsic%20visualization/Circuit%20Module%20Example.png)
+
 
 
 
