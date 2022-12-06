@@ -1,13 +1,14 @@
 
-Simphy is a simulation software in Physics and Geometry. It lets you visualize Physics by creating Free Body Diagrams, analyzing Constraints, showing graphs, making circuits in simulations. It also allows users to save and export simulations. This software is created to make understanding of physics better. Simphy can simulate:
+Simphy is a simulation software in Physics and Geometry. It lets you visualize Physics by creating Free Body Diagrams, analyzing Constraints, showing graphs, making circuit (Current Electricity) simulations, Optics simulations. It also allows users to save and export simulations. This software is created to make understanding of physics better. Simphy can simulate:
 
 Classical Rigid Body Mechanics: Students generally have difficulty in visualizing Rigid Body Newtonian Physics. To rescue them we present you with the most accurate and precise Physics simulator Simphy that generates the curiosity of students and satisfies it at the same time. In mechanics, Simphy simulations can cover almost all concepts.
+
+![Mechanics Module Final](https://user-images.githubusercontent.com/117996068/205262279-10b5e384-bd87-416e-9064-d16c6c3d1872.png)
 
  1. **Static Physics:** Deals with the body and systems at rest or in equilibrium
  2. **Kinematics:** Deals with the motion of object, regardless of its cause
  3. **Newton's Laws of Motion (Dynamics):** Studying cause of motion
 
-![Mechanics Module Final](https://user-images.githubusercontent.com/117996068/205262279-10b5e384-bd87-416e-9064-d16c6c3d1872.png)
 
  4. **Centre of mass**
  5. **Conservation of Momentum**
