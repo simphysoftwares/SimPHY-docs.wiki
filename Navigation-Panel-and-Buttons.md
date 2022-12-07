@@ -10,7 +10,7 @@ You can use keyboard as well as mouse as an input to create and interact with si
 6. Right click on the empty canvas to open the popup menu to edit the world.
 7. Double click to abandon current object creation and allow moving objects/scenes.
           
-**Navigation Panel:**
+# Navigation Panel:
 
 At the central bottom of canvas Simphy has this navigation panel to run the simulations. These are
 
@@ -37,10 +37,14 @@ Also we can change simulation speed with the help of a slider just above this pa
 
 ![Speedcontroller](https://user-images.githubusercontent.com/117996068/205260910-f29ad763-781b-49bc-a3a0-4163e1cff29b.png)
 
+See the below video to get idea about navigation panel
+
+[![Simulation Control tool](https://user-images.githubusercontent.com/117996068/206128294-75de3f8c-f674-4486-b8ed-c0700635d2a0.png)](https://youtu.be/R_4P7HlEoUE)
 
 
+# Paint/Pen tool: 
 
-7. Paint/Pen tool: To write, paint, rub and brush on canvas. When clicked it opens up small toolbar as shown
+To write, paint, rub and brush on canvas, SimPHY has this tool at central upper part of canvas. When clicked it opens up small toolbar as shown
 
 
 
@@ -49,13 +53,11 @@ Also we can change simulation speed with the help of a slider just above this pa
 
 
 
-See the below video to get idea about this panel
-
-[![Simulation Control tool](https://user-images.githubusercontent.com/117996068/206128294-75de3f8c-f674-4486-b8ed-c0700635d2a0.png)](https://youtu.be/R_4P7HlEoUE)
 
 
 
-**Keyboard Controls and Shortcuts**
+
+# Keyboard Controls and Shortcuts
 
 With Simphy you can use keyboard shortcuts to do things faster and easier. Although initially it is difficult to remember keyboard shortcuts, it becomes extremely handy once you are used to them. We tried to make shortcuts as intuitive as possible.
 
