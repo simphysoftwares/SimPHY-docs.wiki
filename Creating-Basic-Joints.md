@@ -22,7 +22,7 @@ We have Rope, Spring, Hinge, Weld, Distance Joint, Pulley, Wheel Joint and Prism
 
 * **Pulley Joint:** This joint is useful in making complex Atwood machines and follows the rules a pulley should follow. It can be made realistic by giving it moment of inertia taking rotation problems into account.
 
- See the below video to understand how to construct basic joints and how end points are selected automatically while making simulations.
+ See the below videos to understand how to construct basic joints and how end points are selected automatically while making simulations. First video will reiterate the definitions above and second video will tell how to construct such joints.
 
-
+[![Basic Joints](https://user-images.githubusercontent.com/117996068/206128352-7b185d91-1bc2-4369-934a-45df649957eb.png)](https://youtu.be/vfRcpdVvUDE)
 [![Basic Joint Cons](https://user-images.githubusercontent.com/117996068/206128274-d34d1694-7daf-4ab5-8881-b6a3879de97d.png)](https://youtu.be/FHUm8IVBWEM)
