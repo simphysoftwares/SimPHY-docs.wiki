@@ -17,9 +17,9 @@ At the central bottom of canvas Simphy has this navigation panel to run the simu
 
 
 
+![Navigation Panel](https://user-images.githubusercontent.com/117996068/206173699-2cf5812f-3f6b-4cc4-9525-840b2c3292d5.png)
 
 
-![Navigation Panel](https://user-images.githubusercontent.com/117996068/205260595-5930eeae-48f7-4c2b-b65b-2f971b691f82.png)
 
 
 
@@ -51,7 +51,7 @@ Also we can change simulation speed with the help of a slider just above this pa
 
 See the below video to get idea about this panel
 
-![](https://user-images.githubusercontent.com/117996068/205261382-e5b90caf-45ed-4e13-9b9c-360fab5188ba.mp4)
+[![Simulation Control tool](https://user-images.githubusercontent.com/117996068/206128294-75de3f8c-f674-4486-b8ed-c0700635d2a0.png)](https://youtu.be/R_4P7HlEoUE)
 
 
 
