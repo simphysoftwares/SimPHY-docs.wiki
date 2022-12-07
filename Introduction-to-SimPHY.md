@@ -91,6 +91,7 @@ A brief video demonstrating working of Optics module and how to create optics si
 
 [![Optics Demo](https://user-images.githubusercontent.com/117996068/206128231-09e725c4-b8d1-471b-b2a7-f157728088d0.png)](https://youtu.be/1ZP4lvJ1rD8)
 
+
 # 4. **Lab Experiments**
 
 Experiments are integral part of scientific study and are great way to do hands-on learning activities. But due to economic constraints, time paucity and higher students to teacher ratio, it's not possible to have set-ups for them. Virtual Lab and Experimentation on SimPHY solves this problem. Teachers can create or get from our 'Pre made simulation bundle' all kinds of Physics experiments on SimPHY.
@@ -149,6 +150,17 @@ Since magnetism and electrodynamics is by default mostly 3D visualization like H
 All these topics can also be felt easier to understand with use of simulations like the one shown in video below,
 
 [![Fluid](https://user-images.githubusercontent.com/117996068/206128290-03e8781a-f26c-494f-809d-1a212a404051.png)](https://youtu.be/PxHB27LRwoA)
+
+# 7. **Geometry Module**
+
+In geometry module, SimPHY provides detailed construction starting from vectors, straight lines, circles, properties of triangle, trigonometry, conic sections and properties related to them, their intersection, pole, polar, making inputs of explicit and implicit functions and plotting them over.
+
+![GEOMETRY TOOLBAR](https://user-images.githubusercontent.com/117996068/206193430-1109d875-90d5-49e1-8fc0-9a5210f98c55.png)
+
+![Geometry Module](https://user-images.githubusercontent.com/117996068/206193468-ead48de3-1ee5-4b9d-9f2b-47315cda6e39.png)
+
+All in all you can check out quickly about all modules for creating here
+[![All Modules](https://user-images.githubusercontent.com/117996068/206128355-01ce2abf-a583-49f3-9038-63d9ce7455a1.png)](https://youtu.be/xRcv8UAUXAs)
 
 In next sections, we will go through the very basics of SimPHY like its canvas, working environment, how to open various modules/ tools and use them with help of navigation panel. Then we will move to describe and instruct about Mechanics Module and its various tools. We will cover how to make simulations interactive using sliders and checkboxes with details over nuances. After that we will move on to circuit, optics and geometry module.
 
