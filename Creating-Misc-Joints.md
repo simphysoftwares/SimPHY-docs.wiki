@@ -3,6 +3,7 @@
 **Rope Joint:** It is an inextensible and unbreakable joint between any two bodies. Just select the icon in the Joint toolbar and click and drag the mouse to create a rope joint. Rope Joint gets slacked when its in compression.
 
 **Weld Joint:** It is a kind of permanent joint that does not allow any motion and fixes the body to the background world or to another body.
+![Misc Joints](https://user-images.githubusercontent.com/117996068/206195377-455ad67a-8120-482f-9969-88159b66f989.png)
 
 This video will help you understand the above mentioned points.
 
