@@ -57,7 +57,7 @@ See the below video to get idea about this panel
 
 **Keyboard Controls and Shortcuts**
 
-    With Simphy you can use keyboard shortcuts to do things faster and easier. Although initially it is difficult to remember keyboard shortcuts, it becomes extremely handy once you are used to them. We tried to make shortcuts as intuitive as possible.
+With Simphy you can use keyboard shortcuts to do things faster and easier. Although initially it is difficult to remember keyboard shortcuts, it becomes extremely handy once you are used to them. We tried to make shortcuts as intuitive as possible.
 
 These shortcuts are application wide shortcuts and work whenever application has focus. 
 
