@@ -32,7 +32,7 @@ Here is a small video covering all above subtopics in a single highly interactiv
 
  1 (f). **Collision**
 
-These three subtopics deal with how complex motions can be simplified with help of some basic Laws in Physics like Momentum Conservation while collisions between bodies. Centre of Mass is the point to which a force may be applied to cause a linear acceleration without an angular acceleration. Here is a glimpse of some examples on how simulations in SimPHY make such visualizations pretty easier for students,
+These three subtopics deal with how complex motions can be simplified with help of some basic Laws in Physics like Momentum Conservation while collisions between bodies is being discussed. Centre of Mass is the point to which a force may be applied to cause a linear acceleration without an angular acceleration. Here is a glimpse of some examples on how simulations in SimPHY make such visualizations pretty easier for students,
 
 [![COM](https://user-images.githubusercontent.com/117996068/206128264-b93d0a04-fe05-457e-a5cd-963779f95ace.png)](https://youtu.be/9VwTjTb4zGQ)
 
@@ -42,7 +42,7 @@ These three subtopics deal with how complex motions can be simplified with help 
  1 (h). **Work, Power & Energy**
 
 These two subtopics are considered toughest in Physics, NOT ANYMORE!
-Check out this conceptually tricky simulation and you will know why SimPHY are best way to learn Physics?
+Check out this conceptually tricky simulation and you will know why SimPHY is best way to learn Physics?
                          
 [![WPE Rotation](https://user-images.githubusercontent.com/117996068/206128367-d4258ee6-321e-46b9-97d4-8a330d2155ea.png)](https://youtu.be/y1AoM_mQMDw)
 
