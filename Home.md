@@ -7,7 +7,7 @@ SimPHY is top of the line physics simulation software. It is easy to use and can
 1. [Introduction to SimPHY](https://github.com/simphysoftwares/SimPHY-docs/wiki/Introduction-to-SimPHY)
 2. [Working Environment](https://github.com/simphysoftwares/SimPHY-docs/wiki/Working-Environment)
 3. [Navigation Panel and buttons](https://github.com/simphysoftwares/SimPHY-docs/wiki/Navigation-Panel-and-Buttons)
-4. [Opening Toolbar](https://github.com/simphysoftwares/SimPHY-docs/wiki/Opening-Toolbars)
+4. [Opening Mechanics Module](https://github.com/simphysoftwares/SimPHY-docs/wiki/Opening-Toolbars)
 5. [Creating different bodies](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Different-Bodies)
 6. [Editing Bodies](https://github.com/simphysoftwares/SimPHY-docs/wiki/Body-Fixtures-and-slicing-tool)
 7. [Creating Basic Joints](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Basic-Joints)
