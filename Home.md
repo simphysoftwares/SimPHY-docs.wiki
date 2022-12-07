@@ -11,7 +11,7 @@ SimPHY is top of the line physics simulation software. It is easy to use and can
 5. [Creating different bodies](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Different-Bodies)
 6. [Creating Basic Joints](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Basic-Joints)
 7. [Creating Misc Joints](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Misc-Joints)
-8. [Editing Bodies](https://github.com/simphysoftwares/SimPHY-docs/wiki/Body-Fixtures-and-slicing-tool)
+8. [Creating Advanced Bodies](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Advanced-Bodies)
 9. [Body Properties and Grid Functioning](https://github.com/simphysoftwares/SimPHY-docs/wiki/Showing-Body-Properties-and-Grid-functioning)
 10. [Opening Object property editor](https://github.com/simphysoftwares/SimPHY-docs/wiki/Opening-Object-Property-Editor-to-edit-body-and-Joints)
 11. [Creating First simulation](https://github.com/simphysoftwares/SimPHY-docs/wiki/Create-your-first-simulation)
