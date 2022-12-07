@@ -150,6 +150,7 @@ All these topics can also be felt easier to understand with use of simulations l
 
 [![Fluid](https://user-images.githubusercontent.com/117996068/206128290-03e8781a-f26c-494f-809d-1a212a404051.png)](https://youtu.be/PxHB27LRwoA)
 
+In next sections, we will go through the very basics of SimPHY like its canvas, working environment, how to open various modules/ tools and use them with help of navigation panel. Then we will move to describe and instruct about Mechanics Module and its various tools. We will cover how to make simulations interactive using sliders and checkboxes with details over nuances. After that we will move on to circuit, optics and geometry module.
 
 
 
