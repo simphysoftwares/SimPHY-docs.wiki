@@ -10,14 +10,17 @@ We have Rope, Spring, Hinge, Weld, Distance Joint, Pulley, Wheel Joint and Prism
 
 ![Basic Joints](https://user-images.githubusercontent.com/117996068/206181142-2607033e-1083-48af-a5f3-bc664e638b99.png)
 
-
 **Rope Joint:** It is an inextensible and unbreakable joint between any two bodies. Just select the icon in the Joint toolbar and click and drag the mouse to create a rope joint. Rope Joint gets slacked when its in compression.
-
-**Revolute Joint:** Also called pin joint or hinge joint, it is a one-degree-of-freedom kinematic pair used frequently in mechanisms and machines. The joint constrains the motion of two bodies to pure rotation along a common axis. The joint does not allow translation, or sliding linear motion. Hinge allows rotation but stops translation.
 
 **Distance Joint:** Just like Rope Joint except it keeps distance constant whether compressed or elongated, i.e. this joint doesn't slack.
 
+
+**Revolute Joint:** Also called pin joint or hinge joint, it is a one-degree-of-freedom kinematic pair used frequently in mechanisms and machines. The joint constrains the motion of two bodies to pure rotation along a common axis. The joint does not allow translation, or sliding linear motion. Hinge allows rotation but stops translation.
+
+
 **Spring Joint:** The spring acts like a piece of elastic that tries to pull the two anchor points together to the exact same position.
+
+**Pulley Joint:** This joint is useful in making complex Atwood machines and follows the rules a pulley should follow. It can be made realistic by giving it moment of inertia taking rotation problems into account.
 
  See the below video to understand how to construct basic joints and how end points are selected automatically while making simulations.
 
