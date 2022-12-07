@@ -110,7 +110,7 @@ Most 2D electrostatics, electrodynamics and magnetism simulations does not requi
 
 Even after covering all crucial and tough topics of Physics in above three modules (Mechanics, Circuit, Optics), still there are several topics which require considerable attention. Simulations of such topics like Modern Physics, Thermodynamics etc can't be directly created using Drag-and-Drop tools and might require great expertize in Coding as well as Physics to get the desired impact in lectures. 
 
-To fill those gaps and present an holistic and comprehensive solution to Physics faculties and enthusiasts out there, we have made 'Simulation Bundles' which are curriculum mapped for global as well as regional schools/universities like
+To fill those gaps and present a holistic and comprehensive solution to Physics faculties and enthusiasts out there, we have made 'Simulation Bundles' which are curriculum mapped for global as well as regional schools/universities like
 
 * CAIE (Cambridge Assessment International Education) IGCSE/ O-level AS and A-levels and Cambridge Pre-U/ AICE Diploma
 * The International Baccalaureate MYP, IBDP and Career-related Programme (IBCP)
