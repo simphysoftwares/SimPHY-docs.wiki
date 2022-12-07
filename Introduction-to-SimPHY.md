@@ -1,105 +1,158 @@
 
-Simphy is a simulation software in Physics and Geometry. It lets you visualize Physics by creating Free Body Diagrams, analyzing Constraints, showing graphs, making circuit (Current Electricity) simulations, Optics simulations. It also allows users to save and export simulations. This software is created to make understanding of physics better. Simphy can simulate:
+SimPHY is a simulation software in Physics and Geometry. It lets you visualize Physics by creating Free Body Diagrams, analyzing Constraints, showing graphs, making circuit (Current Electricity) simulations, Optics simulations and feeling properties of geometrical shapes, vectors and graphs. It also allows users to save and export simulations. This software is created to make understanding of physics better. 
 
-# Classical Rigid Body Mechanics: 
+Simphy can simulate dynamic 2D simulations in Mechanics, Circuits, Optics and Geometry by simple drag-and-drop tools in its fold. Games, 3D simulations and most interactive simulations can be created by writing few lines of code in SimPHY's own intellisense Script Editor in JavaScript. This documentation of SimPHY provides details about how to make most use of it to make your curriculum and lectures more interactive and engaging for students, and for enthusiastic students to learn Physics, constructive geometry, animation, coding and games in a very fun manner.
+
+
+
+# 1. Classical Rigid Body Mechanics: 
+
 Students generally have difficulty in visualizing Rigid Body Newtonian Physics. To rescue them we present you with the most accurate and precise Physics simulator Simphy that generates the curiosity of students and satisfies it at the same time. In mechanics, Simphy simulations can cover almost all concepts. 
-SimPHY Mechanics module lets users create simulations by using simple Drag-and-Drop tools for creating bodies and constraints (Joints) and then visualizing the motion with help of tools such as tracer, timer, camera (frame of reference), ghosting and plotting graphs.
+SimPHY Mechanics module lets users create simulations by using simple Drag-and-Drop tools for creating bodies and constraints (Joints) and then visualizing the motion with help of tools such as tracer, timer, camera (frame of reference), ghosting and plotting graphs. Here is a snapshot of Mechanics module of SimPHY which lets user make simulations in following sub-topics:
+
+![MECHANICS TOOLBAR](https://user-images.githubusercontent.com/117996068/206150785-2c048dc1-7a38-495d-b7ff-6d740c9e9d0a.png)
 
 ![Mechanics Module Final](https://user-images.githubusercontent.com/117996068/205262279-10b5e384-bd87-416e-9064-d16c6c3d1872.png)
 
- 1. **Static Physics:** Deals with the body and systems at rest or in equilibrium
- 2. **Kinematics:** Deals with the motion of object, regardless of its cause
- 3. **Newton's Laws of Motion (Dynamics):** Studying cause of motion
+ 1 (a). **Static Physics:** Deals with the body and systems at rest or in equilibrium. Using Free Body Diagram tool, we can watch the interactions between bodies or system of bodies and resulting forces on them.
+
+ 1 (b). **Kinematics:** Deals with the motion of object, regardless of its cause. Using tracer, graph plots we can easily understand real world and virtual scenarios of 1D/2D/3D motions in SimPHY.
+
+ 1 (c). **Newton's Laws of Motion (Dynamics):** Studying the cause of motion and relation between force and acceleration.
+
+Here is a small video covering all above subtopics in a single highly interactive simulation,
 
 
 [![NLM](https://user-images.githubusercontent.com/117996068/206128320-9a960bc2-19a9-448f-8935-0503521cf1cb.png)](https://youtu.be/h2fQ8BZcU5o)
 
 
- 4. **Centre of mass**
- 5. **Conservation of Momentum**
- 6. **Collision**
+ 1 (d). **Centre of mass**
+
+ 1 (e). **Conservation of Momentum**
+
+ 1 (f). **Collision**
+
+These three subtopics deal with how complex motions can be simplified with help of some basic Laws in Physics like Momentum Conservation while collisions between bodies. Centre of Mass is the point to which a force may be applied to cause a linear acceleration without an angular acceleration. Here is a glimpse of some examples on how simulations in SimPHY make such visualizations pretty easier for students,
 
 [![COM](https://user-images.githubusercontent.com/117996068/206128264-b93d0a04-fe05-457e-a5cd-963779f95ace.png)](https://youtu.be/9VwTjTb4zGQ)
 
 
- 7. **Rotation**
- 8. **Work, Power & Energy**
+ 1 (g). **Rotation**
+
+ 1 (h). **Work, Power & Energy**
+
+These two subtopics are considered toughest in Physics, NOT ANYMORE!
+Check out this conceptually tricky simulation and you will know why SimPHY are best way to learn Physics?
                          
 [![WPE Rotation](https://user-images.githubusercontent.com/117996068/206128367-d4258ee6-321e-46b9-97d4-8a330d2155ea.png)](https://youtu.be/y1AoM_mQMDw)
 
-13. **Thermodynamics**
- 14. **Fluid Mechanics**
- 15. **Kinetic theory of gases**
+# 2. **Current Electricity (Circuit Module)**
+Here is quick look at SimPHY's 'CIRCUIT MODULE' which covers current electricity comprehensively. Teachers and students can now easily create real-world situations of current electricity. 
+![Circuit Module Example](https://user-images.githubusercontent.com/117996068/206150915-d04d8417-0ef5-489e-8a71-a012148d6c0b.png)
 
-[![Fluid](https://user-images.githubusercontent.com/117996068/206128290-03e8781a-f26c-494f-809d-1a212a404051.png)](https://youtu.be/PxHB27LRwoA)
+![circuit module final](https://user-images.githubusercontent.com/117996068/206148429-2ff36308-8c18-45f1-b8f3-f384749c4e9f.png)
 
- 16. **Lab Experiments**
+Best features are:
 
-[![Experimentation](https://user-images.githubusercontent.com/117996068/206128315-37ec3daf-cb1a-45ff-9d7c-e11f7603d428.png)](https://youtu.be/bH_-llZzqL4)
+  a. Create all electrical elements like wire, resistor, capacitor, inductor, bulb and switches.
 
- 17. **Waves**
+  b. Create batteries with AC or DC Source, measuring devices like Ammeter, Voltmeter, Potentiometer, Galvanometer and Transformers.
 
-[![Waves](https://user-images.githubusercontent.com/117996068/206128354-0d223365-da00-4765-9403-fd99e6b07369.png)](https://youtu.be/xA1HQ6io8DI)
+  c. Add Diodes, LED and Transistors in simulations to make them complex according to need. Change input values as per problem statement.
 
+  d. AND, OR, NOT, NOR, NAND, XOR LOGIC GATES.
 
- 11. **Optics**
+  e. Graph tool to plot Current, Voltage or Power across any element and get outputs in form of exportable data.
 
-[![Optics Demo](https://user-images.githubusercontent.com/117996068/206128231-09e725c4-b8d1-471b-b2a7-f157728088d0.png)](https://youtu.be/1ZP4lvJ1rD8)
-
- 9. **Electrodynamics**
-[![Electrostatics](https://user-images.githubusercontent.com/117996068/206128369-40eddc09-1902-4247-8dbd-4d879b64c383.png)](https://youtu.be/yM7IVSfamV0)
-
- 10. **Current Electricity (Sim Circuit)**
+A small demonstration on ease-of-use of Circuit module of SimPHY:
 
 [![Circuit demo](https://user-images.githubusercontent.com/117996068/206128269-ce838da9-99ca-48bd-872c-e23d8f4808ed.png)](https://youtu.be/DS0doIRf5Nk)
 
+# 3. **Ray Optics Module**
+
+‘OPTICS MODULE' of SimPHY covers Ray Optics comprehensively and you can create any real-world situations of Optics into SimPHY.
+
+![OPTICS TOOLBAR](https://user-images.githubusercontent.com/117996068/206151010-d3aa4562-5948-40d5-8776-808e8a333380.png)
+
+![optics Module](https://user-images.githubusercontent.com/117996068/206150677-434cbc8a-2c3a-4174-85c9-124c71bf8783.png)
 
 
- 12. **Modern Physics**
+ Best features are:
+
+a. Create all kind of light sources like Point source, Single ray or parallel beam of light.
+
+b. Create ideal mirrors and lenses (plane, convex or concave), real mirrors from arcs.
+
+c. Create arbitrary refracting surfaces like Prism, thin or thick slab, plane surfaces with varying refractive index.
+
+d. Use the Observer feature to see image formation and number of images formed in any scenario.
+
+A brief video demonstrating working of Optics module and how to create optics simulations:
+
+[![Optics Demo](https://user-images.githubusercontent.com/117996068/206128231-09e725c4-b8d1-471b-b2a7-f157728088d0.png)](https://youtu.be/1ZP4lvJ1rD8)
+
+# 4. **Lab Experiments**
+
+Experiments are integral part of scientific study and are great way to do hands-on learning activities. But due to economic constraints, time paucity and higher students to teacher ratio, it's not possible to have set-ups for them. Virtual Lab and Experimentation on SimPHY solves this problem. Teachers can create or get from our 'Pre made simulation bundle' all kinds of Physics experiments on SimPHY.
+
+Here is small video of Physics Experiments on,
+1. Measurement devices like Vernier Callipers and Micrometer
+2. Experiment to find focal length using OPTICAL BENCH
+
+[![Experimentation](https://user-images.githubusercontent.com/117996068/206128315-37ec3daf-cb1a-45ff-9d7c-e11f7603d428.png)](https://youtu.be/bH_-llZzqL4)
+
+# 5. **Electrodynamics**
+Most 2D electrostatics, electrodynamics and magnetism simulations does not require coding as we have easy option to create any field (like electric fields and magnetic field in this case) and give charge to any body. More advanced and complex and 3D simulations can be made by coding in script editor of SimPHY, which will be discussed and documented after simpler creations are learnt.
+
+[![Electrostatics](https://user-images.githubusercontent.com/117996068/206128369-40eddc09-1902-4247-8dbd-4d879b64c383.png)](https://youtu.be/yM7IVSfamV0)
+
+# 6. **Other topics (Coding based)**
+
+Even after covering all crucial and tough topics of Physics in above three modules (Mechanics, Circuit, Optics), still there are several topics which require considerable attention. Simulations of such topics like Modern Physics, Thermodynamics etc can't be directly created using Drag-and-Drop tools and might require great expertize in Coding as well as Physics to get the desired impact in lectures. 
+
+To fill those gaps and present an holistic and comprehensive solution to Physics faculties and enthusiasts out there, we have made 'Simulation Bundles' which are curriculum mapped for global as well as regional schools/universities like
+
+* CAIE (Cambridge Assessment International Education) IGCSE/ O-level AS and A-levels and Cambridge Pre-U/ AICE Diploma
+* The International Baccalaureate MYP, IBDP and Career-related Programme (IBCP)
+* Grade 9th to 12th (CBSE/ Regional Boards/ CISCE exams ICSC and ISC)
+* Basic UnderGraduate Physics.
+
+We do understand that teachers might not be apt or interested to code due to time paucity, hence we have pre-made simulations that teachers can choose from and use them in classrooms. These can be accessed [here](www.simulations.simphy.com). Teachers interested to create simulations by themselves are welcome to code on our platform SimPHY to create simulations of their likings. 
+Technical team at SimPHY also provides customized simulations to users on their demand.
+
+Some of such topics whose simulations can be created using coding, or can be asked from us includes, but not limited to:
+ 
+6 (a). **Waves:** 
+
+These simulations are great to visualize mechanical waves, transverse/longitudinal waves and their properties, interference, Wave Optics, Polarization, Diffraction, Young Double Slit Experiment (YDSE), WaveFronts, sound waves, Doppler's effect, sonic boom.
+
+[![Waves](https://user-images.githubusercontent.com/117996068/206128354-0d223365-da00-4765-9403-fd99e6b07369.png)](https://youtu.be/xA1HQ6io8DI)
+
+6 (b). **Modern Physics:**
+
+Have a look at PhotoElectric Effect Simulation on SimPHY to get an idea of how useful these pre-made simulations are,
 
 [![Modern Physics](https://user-images.githubusercontent.com/117996068/206128363-0a62cc27-66fd-48e8-afc5-4fc9bf2213af.png)](https://youtu.be/xyPWfXrldl4)
 
- 
+6 (c). **Magnetism**
 
-
-
-
-
-
-18. **Magnetism**
+Since magnetism and electrodynamics is by default mostly 3D visualization like Homopolar motor, bending of charges perpendicular to surface, magnetic field lines inside solenoid, toroid etc. all such visualizations are very easy on SimPHY and its associated simulation bundle
 
 [![Magnetism](https://user-images.githubusercontent.com/117996068/206128347-714f8aef-4983-4eba-a35d-d56fbc4fc309.png)](https://youtu.be/ta1L03oujnY)
 
+6 (d). **Thermodynamics**
+
+6 (e). **Fluid Mechanics**
+
+6 (f). **Kinetic theory of gases**
+
+All these topics can also be felt easier to understand with use of simulations like the one shown in video below,
+
+[![Fluid](https://user-images.githubusercontent.com/117996068/206128290-03e8781a-f26c-494f-809d-1a212a404051.png)](https://youtu.be/PxHB27LRwoA)
 
 
 
 
-[![Body Labels, axis](https://user-images.githubusercontent.com/117996068/206128248-78cf867b-41b6-4bc0-b8f2-e344f81ce273.png)](https://youtu.be/37Ui0m1d7CM)
-[![Tracer](https://user-images.githubusercontent.com/117996068/206128256-324619da-3879-4b5f-9e9b-38588bf9b0ca.png)](https://youtu.be/49f__b4mQDk)
-[![Body Properties](https://user-images.githubusercontent.com/117996068/206128261-1021353d-5432-40e1-9096-0bbed768ac7a.png)](https://youtu.be/4_WrmvNdklY)
-
-[![Misc Joint Cons](https://user-images.githubusercontent.com/117996068/206128272-a6891d2d-494b-4dde-aa9e-dc17a95a022c.png)](https://youtu.be/EbcLds9Fp6w)
-[![Basic Joint Cons](https://user-images.githubusercontent.com/117996068/206128274-d34d1694-7daf-4ab5-8881-b6a3879de97d.png)](https://youtu.be/FHUm8IVBWEM)
-[![Graph Tool](https://user-images.githubusercontent.com/117996068/206128279-2b840daa-ec39-47a6-b184-c5c2b5bc0ceb.png)](https://youtu.be/HgTgJj9pF1Y)
-[![Simulation Tree Panel](https://user-images.githubusercontent.com/117996068/206128284-9cd3ddb4-f932-43c6-b9e3-f2c9a322cf59.png)](https://youtu.be/JS-oy7i59Tw)
-[![Timer](https://user-images.githubusercontent.com/117996068/206128287-b755e3ad-3ed4-4a88-ac6a-69d3a1ef0968.png)](https://youtu.be/M-xm0uif_tQ)
-
-[![Simulation Control tool](https://user-images.githubusercontent.com/117996068/206128294-75de3f8c-f674-4486-b8ed-c0700635d2a0.png)](https://youtu.be/R_4P7HlEoUE)
-[![Making Basic Bodies](https://user-images.githubusercontent.com/117996068/206128299-186eb9f6-d039-48d5-bb6f-1aed61032876.png)](https://youtu.be/SP0m8tOoVqk)
-[![Bodies From Curve and Text](https://user-images.githubusercontent.com/117996068/206128303-2f1a4239-a82b-4eb2-92fe-1b9e5be0d2c1.png)](https://youtu.be/TVYXVPfqIgM)
-[![Creating First Simulation](https://user-images.githubusercontent.com/117996068/206128310-e0bdb932-a458-4d5a-85fa-8d16e5ad82f6.png)](https://youtu.be/XdFHAtyk__s)
-[![Changing World UI](https://user-images.githubusercontent.com/117996068/206128311-f6f9d6dc-bc87-4db1-b710-47b92fdc3863.png)](https://youtu.be/aQOYcCmCqQQ)
-
-[![Camera tool](https://user-images.githubusercontent.com/117996068/206128322-042bb612-f68e-43ae-87b1-cd6c4f584581.png)](https://youtu.be/hpbUSV_MhkM)
-[![Misc Joints](https://user-images.githubusercontent.com/117996068/206128329-ae165e28-9e41-4360-aa1f-dffbf2c3d5b4.png)](https://youtu.be/j3P1SYFjQcw)
-[![Tracer Ghosting](https://user-images.githubusercontent.com/117996068/206128332-5cd2ebe4-b169-4441-8025-9914e5862986.png)](https://youtu.be/jJbBIf3j8RU)
-[![Hinge vs Wheel Joint](https://user-images.githubusercontent.com/117996068/206128337-9c0f2405-c30d-4c6e-9045-0e9c6d6a4072.png)](https://youtu.be/kx1R4QIVUgk)
-[![Constructive Bodies](https://user-images.githubusercontent.com/117996068/206128340-d1433068-d290-4881-a0b4-8f70cbad4792.png)](https://youtu.be/sEWeuYTDfQE)
-[![Body from images](https://user-images.githubusercontent.com/117996068/206128341-1949239b-523e-49d1-b3ae-8431e1b7b642.png)](https://youtu.be/tAMnbdbouJM)
-
-[![Basic Joints](https://user-images.githubusercontent.com/117996068/206128352-7b185d91-1bc2-4369-934a-45df649957eb.png)](https://youtu.be/vfRcpdVvUDE)
-
-[![All Modules](https://user-images.githubusercontent.com/117996068/206128355-01ce2abf-a583-49f3-9038-63d9ce7455a1.png)](https://youtu.be/xRcv8UAUXAs)
 
 
 
