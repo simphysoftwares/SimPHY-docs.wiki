@@ -4,7 +4,11 @@
 
 **Weld Joint:** It is a kind of permanent joint that does not allow any motion and fixes the body to the background world or to another body.
 
+This video will help you understand the above mentioned points.
 
+[![Misc Joints](https://user-images.githubusercontent.com/117996068/206128329-ae165e28-9e41-4360-aa1f-dffbf2c3d5b4.png)](https://youtu.be/j3P1SYFjQcw)
+
+This video will help you make joints in various scenarios completely
 
 [![Misc Joint Cons](https://user-images.githubusercontent.com/117996068/206128272-a6891d2d-494b-4dde-aa9e-dc17a95a022c.png)](https://youtu.be/EbcLds9Fp6w)
 
