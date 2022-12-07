@@ -21,13 +21,13 @@
 [![Body Properties](https://user-images.githubusercontent.com/117996068/206128261-1021353d-5432-40e1-9096-0bbed768ac7a.png)](https://youtu.be/4_WrmvNdklY)
 
 [![Misc Joint Cons](https://user-images.githubusercontent.com/117996068/206128272-a6891d2d-494b-4dde-aa9e-dc17a95a022c.png)](https://youtu.be/EbcLds9Fp6w)
-[![Basic Joint Cons](https://user-images.githubusercontent.com/117996068/206128274-d34d1694-7daf-4ab5-8881-b6a3879de97d.png)](https://youtu.be/FHUm8IVBWEM)
+
 [![Graph Tool](https://user-images.githubusercontent.com/117996068/206128279-2b840daa-ec39-47a6-b184-c5c2b5bc0ceb.png)](https://youtu.be/HgTgJj9pF1Y)
 [![Simulation Tree Panel](https://user-images.githubusercontent.com/117996068/206128284-9cd3ddb4-f932-43c6-b9e3-f2c9a322cf59.png)](https://youtu.be/JS-oy7i59Tw)
 [![Timer](https://user-images.githubusercontent.com/117996068/206128287-b755e3ad-3ed4-4a88-ac6a-69d3a1ef0968.png)](https://youtu.be/M-xm0uif_tQ)
 
 
-[![Making Basic Bodies](https://user-images.githubusercontent.com/117996068/206128299-186eb9f6-d039-48d5-bb6f-1aed61032876.png)](https://youtu.be/SP0m8tOoVqk)
+
 [![Bodies From Curve and Text](https://user-images.githubusercontent.com/117996068/206128303-2f1a4239-a82b-4eb2-92fe-1b9e5be0d2c1.png)](https://youtu.be/TVYXVPfqIgM)
 [![Creating First Simulation](https://user-images.githubusercontent.com/117996068/206128310-e0bdb932-a458-4d5a-85fa-8d16e5ad82f6.png)](https://youtu.be/XdFHAtyk__s)
 [![Changing World UI](https://user-images.githubusercontent.com/117996068/206128311-f6f9d6dc-bc87-4db1-b710-47b92fdc3863.png)](https://youtu.be/aQOYcCmCqQQ)
