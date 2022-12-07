@@ -1,5 +1,6 @@
 
-![Working Environment](https://github.com/simphysoftwares/SimPHY-docs/blob/main/Getting%20started/Working%20environment.png)
+![WORKING ENVIORNMENT](https://user-images.githubusercontent.com/117996068/206173336-a7ef6d4c-eaef-46fb-86be-c48572c6a8dc.png)
+
 
 **a. Main Menu:** The main menu gives access to the functions of Simphy
 
@@ -25,7 +26,7 @@
 [![Simulation Tree Panel](https://user-images.githubusercontent.com/117996068/206128284-9cd3ddb4-f932-43c6-b9e3-f2c9a322cf59.png)](https://youtu.be/JS-oy7i59Tw)
 [![Timer](https://user-images.githubusercontent.com/117996068/206128287-b755e3ad-3ed4-4a88-ac6a-69d3a1ef0968.png)](https://youtu.be/M-xm0uif_tQ)
 
-[![Simulation Control tool](https://user-images.githubusercontent.com/117996068/206128294-75de3f8c-f674-4486-b8ed-c0700635d2a0.png)](https://youtu.be/R_4P7HlEoUE)
+
 [![Making Basic Bodies](https://user-images.githubusercontent.com/117996068/206128299-186eb9f6-d039-48d5-bb6f-1aed61032876.png)](https://youtu.be/SP0m8tOoVqk)
 [![Bodies From Curve and Text](https://user-images.githubusercontent.com/117996068/206128303-2f1a4239-a82b-4eb2-92fe-1b9e5be0d2c1.png)](https://youtu.be/TVYXVPfqIgM)
 [![Creating First Simulation](https://user-images.githubusercontent.com/117996068/206128310-e0bdb932-a458-4d5a-85fa-8d16e5ad82f6.png)](https://youtu.be/XdFHAtyk__s)
