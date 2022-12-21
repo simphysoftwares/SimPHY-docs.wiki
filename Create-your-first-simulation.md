@@ -8,7 +8,8 @@
 5. Click ‘Play Simulation’ to see the motion as below. 
 6. Now remove spring Joint and see free fall of disc.
 
-![Create First Simulation](https://github.com/simphysoftwares/SimPHY-docs/blob/main/Getting%20started/create%20first%20simulation.gif)
+[![Creating First Simulation](https://user-images.githubusercontent.com/117996068/206128310-e0bdb932-a458-4d5a-85fa-8d16e5ad82f6.png)](https://youtu.be/XdFHAtyk__s)
+
 
 
 
