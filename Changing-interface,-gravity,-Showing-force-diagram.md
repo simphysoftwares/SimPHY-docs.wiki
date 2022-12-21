@@ -1,9 +1,8 @@
 
 
-![Changing UI world properties](https://github.com/simphysoftwares/SimPHY-docs/blob/main/Getting%20started/changing%20world%20properties.gif)
 
 
-
+[![Changing World UI](https://user-images.githubusercontent.com/117996068/206128311-f6f9d6dc-bc87-4db1-b710-47b92fdc3863.png)](https://youtu.be/aQOYcCmCqQQ)
 
 
 
