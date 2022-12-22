@@ -21,5 +21,4 @@ To control body’s motion in particular way, we can use 5 kind of Mass Type in 
    
 **X-motion/Y-motion only:** The body moves only in X direction or Y direction only.
 
-![Object property editor](https://user-images.githubusercontent.com/80441425/110934341-e4423300-8353-11eb-959c-c171203c4a6c.gif)
-
+[![Body Property Editor](https://user-images.githubusercontent.com/117996068/206128261-1021353d-5432-40e1-9096-0bbed768ac7a.png)](https://youtu.be/4_WrmvNdklY)
