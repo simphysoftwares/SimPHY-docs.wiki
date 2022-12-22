@@ -1,6 +1,6 @@
 Body Label/ Name, Centre and Position can be shown using Preference toolbar as shown in video below
 
-[![Body Properties](https://user-images.githubusercontent.com/117996068/206128261-1021353d-5432-40e1-9096-0bbed768ac7a.png)](https://youtu.be/4_WrmvNdklY)
+
 
 **Enabling and disabling grid:** 
 
