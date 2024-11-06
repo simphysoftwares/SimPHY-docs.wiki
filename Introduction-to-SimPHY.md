@@ -16,9 +16,7 @@ Motion visualization is enhanced with tools like Tracers, Timers, Camera (for fr
 
 Here’s a snapshot of SimPHY’s Mechanics module, which supports simulations across various sub-topics:
 
-![MECHANICS TOOLBAR](https://user-images.githubusercontent.com/117996068/206150785-2c048dc1-7a38-495d-b7ff-6d740c9e9d0a.png)
-
-![Mechanics Module Final](https://user-images.githubusercontent.com/117996068/205262279-10b5e384-bd87-416e-9064-d16c6c3d1872.png)
+![MECHANICS MODULE](https://github.com/user-attachments/assets/51fec285-d9d0-4a1c-88ff-9476af2b4b38)
 
  1 (a). **Kinematics:** Deals with the motion of object, regardless of its cause. With tools like Tracers and Graphs, SimPHY makes it easy to understand real-world and virtual scenarios of 1D, 2D, and 3D motion.
 
@@ -63,10 +61,7 @@ Explore this conceptually challenging simulation and see why SimPHY is the best 
 
 Here's a quick look at SimPHY's CIRCUIT MODULE which offers comprehensive coverage of Current Electricity. Teachers and students can easily create simulations that mirror real-world current electricity scenarios.
 
-![Circuit Module Example](https://user-images.githubusercontent.com/117996068/206150915-d04d8417-0ef5-489e-8a71-a012148d6c0b.png)
-
-![circuit module final](https://user-images.githubusercontent.com/117996068/206148429-2ff36308-8c18-45f1-b8f3-f384749c4e9f.png)
-
+![Circuit Module](https://github.com/user-attachments/assets/7e81c7da-8e72-47fe-a404-8b21d2d0c7d9)
 
  Some of the great features are as follows:
 
@@ -89,10 +84,7 @@ A quick demonstration showcasing the ease-of-use of the Circuit Module:
 
 OPTICS MODULE provides comprehensive coverage of Ray Optics, allowing you to create simulations of any real-world optical scenarios.
 
-![OPTICS TOOLBAR](https://user-images.githubusercontent.com/117996068/206151010-d3aa4562-5948-40d5-8776-808e8a333380.png)
-
-![optics Module](https://user-images.githubusercontent.com/117996068/206150677-434cbc8a-2c3a-4174-85c9-124c71bf8783.png)
-
+![OPTICS MODULE](https://github.com/user-attachments/assets/9dba9932-2ed9-41c6-8963-80a5536237ef)
 
  Some of the great features are as follows:
 
@@ -172,10 +164,7 @@ All these topics can also be felt easier to understand with use of simulations l
 
 In geometry module, SimPHY provides detailed construction starting from vectors, straight lines, circles, properties of triangle, trigonometry, conic sections and properties related to them, their intersection, pole, polar, making inputs of explicit and implicit functions and plotting them over.
 
-![GEOMETRY TOOLBAR](https://user-images.githubusercontent.com/117996068/206193430-1109d875-90d5-49e1-8fc0-9a5210f98c55.png)
-
-![Geometry Module](https://user-images.githubusercontent.com/117996068/206193468-ead48de3-1ee5-4b9d-9f2b-47315cda6e39.png)
-
+![GEOMETRY TOOLBAR](https://github.com/user-attachments/assets/f76c9286-839a-4d3c-9a07-8782e0a65eac)
 
 
 
