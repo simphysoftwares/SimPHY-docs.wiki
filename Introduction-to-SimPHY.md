@@ -10,12 +10,11 @@ This documentation provides a comprehensive guide to maximizing SimPHY’s featu
 
 Students often find it challenging to visualize Rigid Body Newtonian Physics. 
 
-To address this, SimPHY offers an accurate and precise Physics simulator that both sparks curiosity and provides answers. It's Mechanics module covers nearly all key concepts, enabling users to create simulations using simple drag-and-drop tools to design bodies and constraints (joints). 
+To address this, SimPHY offers an accurate and precise Physics simulator that both sparks curiosity and provides answers. It's MECHANICS MODULE covers nearly all key concepts, enabling users to create simulations using simple drag-and-drop tools to design bodies and constraints (joints). 
 
 Motion visualization is enhanced with tools like Tracers, Timers, Camera (for frame of reference), Ghosting, and Graphs. 
 
 Here’s a snapshot of SimPHY’s Mechanics module, which supports simulations across various sub-topics:
-![IMG_0767](https://github.com/user-attachments/assets/30318a46-0666-4976-a07a-478d18998825)
 
 ![MECHANICS TOOLBAR](https://user-images.githubusercontent.com/117996068/206150785-2c048dc1-7a38-495d-b7ff-6d740c9e9d0a.png)
 
@@ -39,7 +38,11 @@ Here is a small video covering all above subtopics in a single highly interactiv
 
  1 (f). **Collision**
 
-These three subtopics deal with how complex motions can be simplified with help of some basic Laws in Physics like Momentum Conservation while collisions between bodies is being discussed. Centre of Mass is the point to which a force may be applied to cause a linear acceleration without an angular acceleration. Here is a glimpse of some examples on how simulations in SimPHY make such visualizations pretty easier for students,
+These three subtopics illustrate how complex motions can be simplified using fundamental Physics laws, such as Momentum Conservation during collisions. 
+
+For example, the center of mass is the point where a force can be applied to produce linear acceleration without angular acceleration. 
+
+Here are examples showing how SimPHY simulations make these concepts easier for students to visualize.
 
 [![COM](https://user-images.githubusercontent.com/117996068/206128264-b93d0a04-fe05-457e-a5cd-963779f95ace.png)](https://youtu.be/9VwTjTb4zGQ)
 
@@ -48,53 +51,60 @@ These three subtopics deal with how complex motions can be simplified with help 
 
  1 (h). **Work, Power & Energy**
 
-These two subtopics are considered toughest in Physics, NOT ANYMORE!
-Check out this conceptually tricky simulation and you will know why SimPHY is best way to learn Physics?
+These two subtopics are often considered the toughest in Physics—but not anymore! 
+
+Explore this conceptually challenging simulation and see why SimPHY is the best way to learn Physics.
                          
 [![WPE Rotation](https://user-images.githubusercontent.com/117996068/206128367-d4258ee6-321e-46b9-97d4-8a330d2155ea.png)](https://youtu.be/y1AoM_mQMDw)
 
+
+
 # 2. **Current Electricity (Circuit Module)**
-Here is quick look at SimPHY's 'CIRCUIT MODULE' which covers current electricity comprehensively. Teachers and students can now easily create real-world situations of current electricity. 
+
+Here's a quick look at SimPHY's CIRCUIT MODULE which offers comprehensive coverage of Current Electricity. Teachers and students can easily create simulations that mirror real-world current electricity scenarios.
+
 ![Circuit Module Example](https://user-images.githubusercontent.com/117996068/206150915-d04d8417-0ef5-489e-8a71-a012148d6c0b.png)
 
 ![circuit module final](https://user-images.githubusercontent.com/117996068/206148429-2ff36308-8c18-45f1-b8f3-f384749c4e9f.png)
 
-Best features are:
 
-  a. Create all electrical elements like wire, resistor, capacitor, inductor, bulb and switches.
+ Some of the great features are as follows:
+
+  a. Create all electrical elements like Connecting Wires, Resistors, Capacitors, Inductors, Bulbs and Switches.
 
   b. Create batteries with AC or DC Source, measuring devices like Ammeter, Voltmeter, Potentiometer, Galvanometer and Transformers.
 
-  c. Add Diodes, LED and Transistors in simulations to make them complex according to need. Change input values as per problem statement.
+  c. Add Diodes, LED and Transistors and Logic Gates such as AND, OR, NOT, NOR, NAND, XOR.
 
-  d. AND, OR, NOT, NOR, NAND, XOR LOGIC GATES.
+  d. Graph tool to plot Current, Voltage or Power graph across any element and get outputs in the form of exportable data.
 
-  e. Graph tool to plot Current, Voltage or Power across any element and get outputs in form of exportable data.
 
-A small demonstration on ease-of-use of Circuit module of SimPHY:
+A quick demonstration showcasing the ease-of-use of the Circuit Module:
 
 [![Circuit demo](https://user-images.githubusercontent.com/117996068/206128269-ce838da9-99ca-48bd-872c-e23d8f4808ed.png)](https://youtu.be/DS0doIRf5Nk)
 
+
+
 # 3. **Ray Optics Module**
 
-‘OPTICS MODULE' of SimPHY covers Ray Optics comprehensively and you can create any real-world situations of Optics into SimPHY.
+OPTICS MODULE provides comprehensive coverage of Ray Optics, allowing you to create simulations of any real-world optical scenarios.
 
 ![OPTICS TOOLBAR](https://user-images.githubusercontent.com/117996068/206151010-d3aa4562-5948-40d5-8776-808e8a333380.png)
 
 ![optics Module](https://user-images.githubusercontent.com/117996068/206150677-434cbc8a-2c3a-4174-85c9-124c71bf8783.png)
 
 
- Best features are:
+ Some of the great features are as follows:
 
-a. Create all kind of light sources like Point source, Single ray or parallel beam of light.
+  a. Create light sources such as Point source, Single Ray or Parallel Beam of light.
 
-b. Create ideal mirrors and lenses (plane, convex or concave), real mirrors from arcs.
+  b. Create Ideal Mirrors and Lenses (Plane, Convex or Concave), Real Mirrors from arcs and more.
 
-c. Create arbitrary refracting surfaces like Prism, thin or thick slab, plane surfaces with varying refractive index.
+  c. Create arbitrary refracting surfaces like Prism, thin or thick Slab, plane surfaces with varying refractive index.
 
-d. Use the Observer feature to see image formation and number of images formed in any scenario.
+  d. Use the Observer feature to see image formation and number of images formed in any scenario.
 
-A brief video demonstrating working of Optics module and how to create optics simulations:
+A brief video demonstrating its working and how to create optics simulations:
 
 [![Optics Demo](https://user-images.githubusercontent.com/117996068/206128231-09e725c4-b8d1-471b-b2a7-f157728088d0.png)](https://youtu.be/1ZP4lvJ1rD8)
 
