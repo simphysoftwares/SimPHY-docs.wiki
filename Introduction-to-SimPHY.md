@@ -15,6 +15,7 @@ To address this, SimPHY offers an accurate and precise Physics simulator that bo
 Motion visualization is enhanced with tools like Tracers, Timers, Camera (for frame of reference), Ghosting, and Graphs. 
 
 Here’s a snapshot of SimPHY’s Mechanics module, which supports simulations across various sub-topics:
+![IMG_0767](https://github.com/user-attachments/assets/30318a46-0666-4976-a07a-478d18998825)
 
 ![MECHANICS TOOLBAR](https://user-images.githubusercontent.com/117996068/206150785-2c048dc1-7a38-495d-b7ff-6d740c9e9d0a.png)
 
