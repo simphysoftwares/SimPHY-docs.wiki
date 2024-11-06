@@ -1,26 +1,32 @@
+SimPHY is a simulation software for Physics and Geometry that enhances understanding by allowing users to visualize concepts interactively. It supports creating Free Body Diagrams, analyzing constraints, generating graphs, saving and exporting simulations for further study and more. Designed for deeper engagement, SimPHY makes learning physics more accessible and intuitive.
 
-SimPHY is a simulation software in Physics and Geometry. It lets you visualize Physics by creating Free Body Diagrams, analyzing Constraints, showing graphs, making circuit (Current Electricity) simulations, Optics simulations and feeling properties of geometrical shapes, vectors and graphs. It also allows users to save and export simulations. This software is created to make understanding of physics better. 
+It can create dynamic 2D simulations in Mechanics, Circuits, Optics, and Geometry through easy drag-and-drop tools. For creating games, 3D simulations, and highly interactive models, users can write a few lines of code using SimPHY’s built-in IntelliSense Script Editor in JavaScript. 
 
-Simphy can simulate dynamic 2D simulations in Mechanics, Circuits, Optics and Geometry by simple drag-and-drop tools in its fold. Games, 3D simulations and most interactive simulations can be created by writing few lines of code in SimPHY's own intellisense Script Editor in JavaScript. This documentation of SimPHY provides details about how to make most use of it to make your curriculum and lectures more interactive and engaging for students, and for enthusiastic students to learn Physics, constructive geometry, animation, coding and games in a very fun manner.
+This documentation provides a comprehensive guide to maximizing SimPHY’s features, helping educators make their content more interactive and engaging, while allowing enthusiastic students to explore Physics, constructive geometry, animation, coding, and game development in a fun and hands-on way.
 
 
 
 # 1. Classical Rigid Body Mechanics: 
 
-Students generally have difficulty in visualizing Rigid Body Newtonian Physics. To rescue them we present you with the most accurate and precise Physics simulator Simphy that generates the curiosity of students and satisfies it at the same time. In mechanics, Simphy simulations can cover almost all concepts. 
-SimPHY Mechanics module lets users create simulations by using simple Drag-and-Drop tools for creating bodies and constraints (Joints) and then visualizing the motion with help of tools such as tracer, timer, camera (frame of reference), ghosting and plotting graphs. Here is a snapshot of Mechanics module of SimPHY which lets user make simulations in following sub-topics:
+Students often find it challenging to visualize Rigid Body Newtonian Physics. 
+
+To address this, SimPHY offers an accurate and precise Physics simulator that both sparks curiosity and provides answers. It's Mechanics module covers nearly all key concepts, enabling users to create simulations using simple drag-and-drop tools to design bodies and constraints (joints). 
+
+Motion visualization is enhanced with tools like Tracers, Timers, Camera (for frame of reference), Ghosting, and Graphs. 
+
+Here’s a snapshot of SimPHY’s Mechanics module, which supports simulations across various sub-topics:
 
 ![MECHANICS TOOLBAR](https://user-images.githubusercontent.com/117996068/206150785-2c048dc1-7a38-495d-b7ff-6d740c9e9d0a.png)
 
 ![Mechanics Module Final](https://user-images.githubusercontent.com/117996068/205262279-10b5e384-bd87-416e-9064-d16c6c3d1872.png)
 
- 1 (a). **Static Physics:** Deals with the body and systems at rest or in equilibrium. Using Free Body Diagram tool, we can watch the interactions between bodies or system of bodies and resulting forces on them.
+ 1 (a). **Kinematics:** Deals with the motion of object, regardless of its cause. With tools like Tracers and Graphs, SimPHY makes it easy to understand real-world and virtual scenarios of 1D, 2D, and 3D motion.
 
- 1 (b). **Kinematics:** Deals with the motion of object, regardless of its cause. Using tracer, graph plots we can easily understand real world and virtual scenarios of 1D/2D/3D motions in SimPHY.
+ 1 (b). **Newton's Laws of Motion (Statics):** Deals with the body and systems at rest or in equilibrium. Using the Free Body Diagram tool, users can observe interactions between bodies or systems of bodies and visualize the resulting forces acting on them.
 
  1 (c). **Newton's Laws of Motion (Dynamics):** Studying the cause of motion and relation between force and acceleration.
 
-Here is a small video covering all above subtopics in a single highly interactive simulation,
+Here is a small video covering all above subtopics in a single highly interactive simulation:
 
 
 [![NLM](https://user-images.githubusercontent.com/117996068/206128320-9a960bc2-19a9-448f-8935-0503521cf1cb.png)](https://youtu.be/h2fQ8BZcU5o)
