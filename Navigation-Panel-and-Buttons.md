@@ -41,8 +41,8 @@ To write, paint, rub and brush on canvas, SimPHY has this tool at central upper 
 
 ![Paint toolbar](https://github.com/user-attachments/assets/7d5d0ec1-1f39-4a55-8ebd-ce510d5a84cd)
 
+![8](https://github.com/user-attachments/assets/3be215e6-0a62-4077-984c-45189c891d80)
 
-![8](https://github.com/user-attachments/assets/790d3227-a2eb-41d3-bb9a-95eb3f596753)
 
 
 
