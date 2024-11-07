@@ -15,12 +15,7 @@ You can use keyboard as well as mouse as an input to create and interact with si
 At the central bottom of canvas Simphy has this navigation panel to run the simulations. These are
 
 
-
-
-![Navigation Panel](https://user-images.githubusercontent.com/117996068/206173699-2cf5812f-3f6b-4cc4-9525-840b2c3292d5.png)
-
-
-
+![Navigation Panel](https://github.com/user-attachments/assets/8006884a-781f-4a44-b674-de7b0a5495b5)
 
 
 1. Move tool icon: To get the cursor easily as it is used at every next step while creating and running simulation.
@@ -32,10 +27,7 @@ At the central bottom of canvas Simphy has this navigation panel to run the simu
 Also we can change simulation speed with the help of a slider just above this panel which controls the speed at which simulation renders itself on canvas.
 
 
-
-
-
-![Speedcontroller](https://user-images.githubusercontent.com/117996068/205260910-f29ad763-781b-49bc-a3a0-4163e1cff29b.png)
+![Speedcontroller](https://github.com/user-attachments/assets/b8c159b6-b0bf-4249-8018-79a798f0a36f)
 
 See the below video to get idea about navigation panel
 
@@ -47,9 +39,7 @@ See the below video to get idea about navigation panel
 To write, paint, rub and brush on canvas, SimPHY has this tool at central upper part of canvas. When clicked it opens up small toolbar as shown
 
 
-
-
-![Paint toolbar](https://user-images.githubusercontent.com/117996068/205260982-4758391a-25b5-42ee-b0b5-ee175c582ce4.png)
+![Paint toolbar](https://github.com/user-attachments/assets/7d5d0ec1-1f39-4a55-8ebd-ce510d5a84cd)
 
 
 
