@@ -1,14 +1,8 @@
-To create joints open the joint toolbar and then select any joint you want to attach with body. 
-
-We have Rope, Spring, Hinge, Weld, Distance Joint, Pulley, Wheel Joint and Prismatic Joints.
-
-
+To create joints open the Joints toolbar and then select any joint you want to attach with a body.
 
 1. To create constraint motion of any body i.e. to allow limited degree of freedom, Simphy uses many kinds of Joints like Distance joint, thread joint, pulley joint, hinge etc. which can be accessed in the Joint toolbar. 
 2. Anchor points can be between two bodies or between background wall and any one body. If one end of the joint does not lie on the body then it gets clamped or hooked at the background wall. 
 3. You can edit properties of Joints like size, color, opacity, damping in the property tab of any Joint as shown below. Real situations can be created by including damping.
-
-![Basic Joints](https://user-images.githubusercontent.com/117996068/206181142-2607033e-1083-48af-a5f3-bc664e638b99.png)
 
 * **Rope Joint:** It is an inextensible and unbreakable joint between any two bodies. Just select the icon in the Joint toolbar and click and drag the mouse to create a rope joint. Rope Joint gets slacked when its in compression.
 
@@ -22,7 +16,6 @@ We have Rope, Spring, Hinge, Weld, Distance Joint, Pulley, Wheel Joint and Prism
 
 * **Pulley Joint:** This joint is useful in making complex Atwood machines and follows the rules a pulley should follow. It can be made realistic by giving it moment of inertia taking rotation problems into account.
 
- See the below videos to understand how to construct basic joints and how end points are selected automatically while making simulations. First video will reiterate the definitions above and second video will tell how to construct such joints.
+ See the below videos to understand how to construct basic joints and how end points are selected automatically while making simulations. 
 
-[![Basic Joints](https://user-images.githubusercontent.com/117996068/206128352-7b185d91-1bc2-4369-934a-45df649957eb.png)](https://youtu.be/vfRcpdVvUDE)
-[![Basic Joint Cons](https://user-images.githubusercontent.com/117996068/206128274-d34d1694-7daf-4ab5-8881-b6a3879de97d.png)](https://youtu.be/FHUm8IVBWEM)
+[![Basic Joints](https://github.com/user-attachments/assets/9dfa571f-1e9d-49da-8feb-f21e346ef5f4)](https://youtu.be/T1ZqYSCutgc)
