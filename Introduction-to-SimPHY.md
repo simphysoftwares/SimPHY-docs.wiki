@@ -158,7 +158,7 @@ Since magnetism and electrodynamics is by default mostly 3D visualization like H
 
 All these topics can also be felt easier to understand with use of simulations like the one shown in video below,
 
-[![Fluid](https://user-images.githubusercontent.com/117996068/206128290-03e8781a-f26c-494f-809d-1a212a404051.png)](https://youtu.be/PxHB27LRwoA)
+[![Fluid](https://user-images.githubusercontent.com/117996068/206128290-03e8781a-f26c-494f-809d-1a212a404051.png)](https://youtu.be/eXQi8gjTBV4)
 
 # 7. **Geometry Module**
 
