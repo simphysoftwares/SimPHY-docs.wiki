@@ -26,8 +26,7 @@ Here’s a snapshot of SimPHY’s Mechanics module, which supports simulations a
 
 Here is a small video covering all above subtopics in a single highly interactive simulation:
 
-
-[![NLM](https://user-images.githubusercontent.com/117996068/206128320-9a960bc2-19a9-448f-8935-0503521cf1cb.png)](https://youtu.be/d_Zr11o0MPs)
+[![NLM](https://github.com/user-attachments/assets/710a4f8b-50c1-4968-823d-82c4e4123c97)](https://youtu.be/d_Zr11o0MPs)
 
 
  1 (d). **Centre of mass**
