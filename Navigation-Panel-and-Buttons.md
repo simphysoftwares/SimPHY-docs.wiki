@@ -26,10 +26,8 @@ At the central bottom of canvas Simphy has this navigation panel to run the simu
 6. Step simulation button: If we keep this button pressed by mouse, the simulation runs slowly and smoothly so that we can gather information even if the simulation is too fast. It is very useful button to visualize and explain what is happening.
 Also we can change simulation speed with the help of a slider just above this panel which controls the speed at which simulation renders itself on canvas.
 
-![7](https://github.com/user-attachments/assets/45741e7e-bfff-4e53-8e82-c834b6388dcd)
 
-
-![Speedcontroller](https://github.com/user-attachments/assets/b8c159b6-b0bf-4249-8018-79a798f0a36f)
+![Speedcontroller](https://github.com/user-attachments/assets/45741e7e-bfff-4e53-8e82-c834b6388dcd)
 
 See the below video to get idea about navigation panel
 
