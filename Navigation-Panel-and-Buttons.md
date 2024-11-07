@@ -26,6 +26,8 @@ At the central bottom of canvas Simphy has this navigation panel to run the simu
 6. Step simulation button: If we keep this button pressed by mouse, the simulation runs slowly and smoothly so that we can gather information even if the simulation is too fast. It is very useful button to visualize and explain what is happening.
 Also we can change simulation speed with the help of a slider just above this panel which controls the speed at which simulation renders itself on canvas.
 
+![7](https://github.com/user-attachments/assets/45741e7e-bfff-4e53-8e82-c834b6388dcd)
+
 
 ![Speedcontroller](https://github.com/user-attachments/assets/b8c159b6-b0bf-4249-8018-79a798f0a36f)
 
@@ -40,8 +42,6 @@ To write, paint, rub and brush on canvas, SimPHY has this tool at central upper 
 
 
 ![Paint toolbar](https://github.com/user-attachments/assets/7d5d0ec1-1f39-4a55-8ebd-ce510d5a84cd)
-
-![8](https://github.com/user-attachments/assets/3be215e6-0a62-4077-984c-45189c891d80)
 
 
 
