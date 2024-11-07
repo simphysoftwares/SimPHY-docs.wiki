@@ -29,7 +29,7 @@ Also we can change simulation speed with the help of a slider just above this pa
 
 ![Speedcontroller](https://github.com/user-attachments/assets/45741e7e-bfff-4e53-8e82-c834b6388dcd)
 
-<img src="https://github.com/user-attachments/assets/45741e7e-bfff-4e53-8e82-c834b6388dcd" width="50" height="50">
+<img src="https://github.com/user-attachments/assets/45741e7e-bfff-4e53-8e82-c834b6388dcd" width="500" height="200">
 
 See the below video to get idea about navigation panel
 
