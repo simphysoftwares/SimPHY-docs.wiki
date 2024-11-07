@@ -1,6 +1,5 @@
 
-![WORKING ENVIORNMENT](https://user-images.githubusercontent.com/117996068/206173336-a7ef6d4c-eaef-46fb-86be-c48572c6a8dc.png)
-
+![WORKING ENVIORNMENT](https://github.com/user-attachments/assets/196f5332-f5a1-440a-b10e-1b19e39a86bb)
 
 **A. Main Menu:** The main menu gives access to the Modules of Simphy.
 
