@@ -9,7 +9,7 @@
 6. [Creating Joints: Basic](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Basic-Joints)
 7. [Creating Miscellaneous Joints](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Misc-Joints)
 8. [Creating Miscellaneous Bodies](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Advanced-Bodies)
-9. [Edit Properties of Body or Joint](https://github.com/simphysoftwares/SimPHY-docs/wiki/Opening-Object-Property-Editor-to-edit-body-and-Joints)
+9. [Edit Properties of Body or Joint](https://github.com/simphysoftwares/SimPHY-docs/wiki/Edit-Object-Properties-of-Body-or-Joint)
 10. [Creating First simulation](https://github.com/simphysoftwares/SimPHY-docs/wiki/Create-your-first-simulation)
 11. [Editing world UI](https://github.com/simphysoftwares/SimPHY-docs/wiki/Changing-interface,-gravity,-Showing-force-diagram)
 
