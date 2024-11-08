@@ -22,19 +22,14 @@ With Simphy you can use keyboard shortcuts to do things faster and easier. Altho
 
 These shortcuts are application wide shortcuts and work whenever application has focus. 
 
-Keyboard ShortCut                Functioning
 
-Ctrl + N                         Creates new simulation
+Ctrl + N : Creates new simulation
 
-Ctrl + O                         Shows file dialog to open already saved simulation
+Ctrl + O : Shows file dialog to open already saved simulation
 
-Ctrl + I                         Shows file dialog to import objects from saved simulation to current simulation
+Ctrl + S : Shows dialog to save current simulation to file
 
-Ctrl + S                         Shows dialog to save current simulation to file
-
-Ctrl + T                         show/hide property table
-
-Ctrl + R                         Resets simulation to initial state (state when it was opened or previously saved)
+Ctrl + R : Resets simulation to initial state (state when it was opened or previously saved)
 
 
 
