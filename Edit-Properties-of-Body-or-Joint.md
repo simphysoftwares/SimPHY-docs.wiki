@@ -2,6 +2,7 @@ Bodies or Joints have certain properties which are visible such as name, shape, 
 
 You can change them from the Properties Panel which can be accessed by clicking on Settings icon and then selecting Property Table icon from the sub-toolbar as shown below.
 
+![Properties Panel](https://github.com/user-attachments/assets/9600dfba-658b-4d1d-8a1a-990fa3aa0c42)
 
-And here's a brief demonstration on how edit these properties for a body and a joint.
+And here's a brief demonstration on how to edit these properties for a body and a joint.
 
