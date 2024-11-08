@@ -33,33 +33,3 @@ See the below video to get idea about navigation panel
 [![Simulation Control tool](https://user-images.githubusercontent.com/117996068/206128294-75de3f8c-f674-4486-b8ed-c0700635d2a0.png)](https://youtu.be/R_4P7HlEoUE)
 
 
-# Paint/Pen tool: 
-
-To write, paint, rub and brush on canvas, SimPHY has this tool at central upper part of canvas. When clicked it opens up small toolbar as shown
-
-
-<img src="https://github.com/user-attachments/assets/7d5d0ec1-1f39-4a55-8ebd-ce510d5a84cd" width="800" height="300">
-
-
-
-# Keyboard Controls and Shortcuts
-
-With Simphy you can use keyboard shortcuts to do things faster and easier. Although initially it is difficult to remember keyboard shortcuts, it becomes extremely handy once you are used to them. We tried to make shortcuts as intuitive as possible.
-
-These shortcuts are application wide shortcuts and work whenever application has focus. 
-
-Keyboard ShortCut                Functioning
-
-Ctrl + N                         Creates new simulation
-
-Ctrl + O                         Shows file dialog to open already saved simulation
-
-Ctrl + I                         Shows file dialog to import objects from saved simulation to current simulation
-
-Ctrl + S                         Shows dialog to save current simulation to file
-
-Ctrl + T                         show/hide property table
-
-Ctrl + R                         Resets simulation to initial state (state when it was opened or previously saved)
-
-
