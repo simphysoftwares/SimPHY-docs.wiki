@@ -4,18 +4,11 @@
 
 **Weld Joint:** It is a kind of permanent joint that does not allow any motion and fixes the body to the background world or to another body.
 
-This video will help you understand the above mentioned points.
-
-[![Misc Joints](https://user-images.githubusercontent.com/117996068/206215787-35f82204-e301-426d-b028-8f8d20c509cc.png)](https://youtu.be/j3P1SYFjQcw)
-
-This video will help you make joints in various scenarios completely
-
-[![Misc Joint Cons](https://user-images.githubusercontent.com/117996068/206128272-a6891d2d-494b-4dde-aa9e-dc17a95a022c.png)](https://youtu.be/EbcLds9Fp6w)
-
 **Wheel Joint:** This Joint when used on a body provides a constraint on it to rotate around another body, just like a wheel.
-Here is a video describing subtle difference between toy cart made with help of wheel joint and with help of hinge.
 
-[![Hinge vs Wheel Joint](https://user-images.githubusercontent.com/117996068/206128337-9c0f2405-c30d-4c6e-9045-0e9c6d6a4072.png)](https://youtu.be/kx1R4QIVUgk)
+Here is a video demonstrating how to add the above joints including the subtle difference between wheel joint and hinge joint.
+
+[![Hinge vs Wheel Joint](https://github.com/user-attachments/assets/963f2587-c1ca-4ed5-a089-1ccceaaecfa9)](https://youtu.be/lDS9nvm0t9c)
 
 
 
