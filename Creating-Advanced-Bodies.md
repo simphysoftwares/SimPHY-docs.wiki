@@ -2,7 +2,7 @@
 
 Advanced shapes can be created from the Tools menu as shown below.
 
-<img src="https://github.com/user-attachments/assets/e194053e-ca26-4624-b2aa-f0bc8073d508" width="600" height="230">
+<img src="https://github.com/user-attachments/assets/e194053e-ca26-4624-b2aa-f0bc8073d508" width="600" height="240">
 
 1. **Constructive Bodies:**
 Two or more bodies can be overlapped upon each other (while simulation is in paused state). Then you can either create Union, Intersection, Difference, Exclusive OR kind of body with respect to two bodies selected.
