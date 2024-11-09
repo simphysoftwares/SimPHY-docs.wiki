@@ -1,11 +1,12 @@
-1. Right click on working area 
-2. Choose ADD WIDGET 
-3. Choose Add slider or checkbox as per your choice 
+1. Right click on the canvas/World
+2. Hover over ADD WIDGET 
+3. Select Add Slider or Checkbox as per your choice.
 
-![slider and checkbox location](https://github.com/simphysoftwares/SimPHY-docs/blob/main/MAking%20simulation%20interactive/1-%20add%20widet%20option.png)
+<img width="308" alt="Screenshot 2024-11-09 at 6 44 28 PM" src="https://github.com/user-attachments/assets/f137574c-d350-41da-b3fd-c4292406281e">
 
 
-4. By hovering your mouse over the PROPERTIES , you can change  or play with the properties of the slider/checkbox by double clicking on it’s value.
-![property table image](https://github.com/simphysoftwares/SimPHY-docs/blob/main/MAking%20simulation%20interactive/2-%20property%20table%20image.png)
+4. Select the checkbox/slider and you can change or play with the properties from the Property Panel.
+
+<img width="473" alt="Screenshot 2024-11-09 at 6 45 04 PM" src="https://github.com/user-attachments/assets/645bc72c-d331-4c2e-beb1-fa080250ba0b">
 
 		
