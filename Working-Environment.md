@@ -14,7 +14,11 @@
 
 **F. Canvas:** Main Display of Simphy, where simulation is rendered (obviously it can not be hidden).       
 
+Watch the video below to see how you can show/hide toolbars and Property Panel, also notice that on creating objects, they get listed under Tree Panel. 
 
+Note: Instructions to create objects from Mechanics and Circuit module appear on the bottom-right whereas for Optics and Geometry objects, they are shown in the Status bar.
+
+[![Changing World UI](https://github.com/user-attachments/assets/2776e79f-ebba-42df-b4a7-bade6c9ffc09)](https://youtu.be/78eMCyCXCOE)
 
 # Keyboard Controls and Shortcuts
 
