@@ -1,13 +1,17 @@
 **Camera**
 
-To change the frame of reference to view objects in different FoR, Simphy has a camera feature in the Visualization toolbar. The axis can get attached to any body’s Centre of mass. If you want the camera to rotate with the body, you can select ‘Allow Rotation’.
+SimPHY's camera feature in the Visualization toolbar allows you to change the frame of reference, i.e. to view objects from different perspectives. The axis can be attached to any body's center of mass, and by selecting "Allow Rotation," the camera will rotate along with the body.
 
-[![Camera tool](https://user-images.githubusercontent.com/117996068/206128322-042bb612-f68e-43ae-87b1-cd6c4f584581.png)](https://youtu.be/hpbUSV_MhkM)
+Watch the video below to see it in action!
+
+[![Camera tool](https://github.com/user-attachments/assets/b91bd462-5fb6-4a6f-97af-636229287204)](https://youtu.be/KhRW_90kvjM)
 
 
 **Graph**
  
-Plotting graphs gets easier will our graph plotter tool which feeds on real time data to give you precise changes in variables wrt other variables such as time. We can plot x, y position and velocities in X and Y directions, speed, momentum, force, energies etc with respect to time or other variables.
+Our graph plotter tool makes it easy to plot graphs using real-time data, providing precise changes in variables relative to others, such as time. You can plot variables like x and y positions, velocities in X and Y directions, speed, momentum, force, energies, and more with respect to time or other selected variables.
 
-[![Graph Tool](https://user-images.githubusercontent.com/117996068/206128279-2b840daa-ec39-47a6-b184-c5c2b5bc0ceb.png)](https://youtu.be/HgTgJj9pF1Y)
+Watch the video below to see it in action!
+
+[![Graph Tool](https://github.com/user-attachments/assets/dbfbffd3-3c1c-48db-a6b4-f525ab7ea51d)](https://youtu.be/mtRiXeQBndE)
 
