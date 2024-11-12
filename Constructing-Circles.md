@@ -1,10 +1,6 @@
 ![circle-tool-location](https://github.com/user-attachments/assets/76dc764a-53f1-4ea3-bfca-de1215b63749)
 
-Use the above toolbar to create a circle by using different ways. Like if you want to form a circle with a center and radius, just click the first way “circle 2 points” then 
-1. Click on a point on the screen that will be treated as its center. 
-2. Click on the other point and its distance from the previous point will be considered as radius.
-
-Note: Follow the instructions on the status bar for construction of circle geometry.
+Use the above toolbar to create a circle by using different ways as shown.
 	            
 For example you can create a circle with a radius controlled by a slider using the steps shown below.
 ![circle-tool-demo](https://user-images.githubusercontent.com/80441425/110763868-5a716780-8278-11eb-997c-501693cf1047.gif)
