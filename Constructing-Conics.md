@@ -2,7 +2,7 @@ These tools are created to help learn the geometry and properties of conic secti
 
 Click this icon to create conics:
 
-![conic-tool-location](https://github.com/user-attachments/assets/df7d40d6-91d0-4f3c-b5f1-9dc49a78e029)
+![conic-tool-location](https://github.com/user-attachments/assets/6b8f5284-86b4-40d5-b228-e31a4e703954)
 
 You can create parabola, ellipse, hyperbola by using different parameters. Just select any one and follow the bottom instructions.
 
