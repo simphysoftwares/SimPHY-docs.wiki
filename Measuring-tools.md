@@ -1,4 +1,4 @@
-![measuring tool location](https://user-images.githubusercontent.com/80441425/110774568-f2288300-8283-11eb-9ceb-10f2651f04d2.png)
+![measuring tool location](https://github.com/user-attachments/assets/240b231b-8e1e-496f-b971-4deceb8c553b)
 
 Using this tool menu one can 
 1. One can get information about any curve or point like equations or coordinates.
