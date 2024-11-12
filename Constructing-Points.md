@@ -1,7 +1,6 @@
 The points are basic building blocks of almost all constructions, you can create various types of points free or dynamic following some constraint. 
 
-![geometry-point-tool-location](https://user-images.githubusercontent.com/80441425/111023781-ef9f6800-8400-11eb-87cd-05fb82572385.png)
-
+![geometry-point-tool-location](https://github.com/user-attachments/assets/48a77fb3-88c0-436c-9cd2-9d7718f0a4f3)
 	     
 The following types of points can be constructed from these tools
 1. **Free Point** - You can create a free point anywhere in the Simphy world. The point you create can automatically snap to another point or to a curve (constrained to lie on the curve)  or to the special points (like intersection of curves or extrema of function) if the mouse is sufficiently close to them. You will get the visual feedback of possible snap points on mouse move events, when this tool is active.
