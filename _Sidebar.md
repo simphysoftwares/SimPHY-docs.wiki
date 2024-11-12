@@ -11,7 +11,7 @@
 8. [Creating Miscellaneous Bodies](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Advanced-Bodies)
 9. [Edit Properties of Body or Joint](https://github.com/simphysoftwares/SimPHY-docs/wiki/Edit-Properties-of-Body-or-Joint)
 10. [Creating First simulation](https://github.com/simphysoftwares/SimPHY-docs/wiki/Create-your-first-simulation)
-11. [Editing world UI](https://github.com/simphysoftwares/SimPHY-docs/wiki/Changing-interface,-gravity,-Showing-force-diagram)
+11. [Editing world UI](https://github.com/simphysoftwares/SimPHY-docs/wiki/Changing-World-UI)
 
 **Basic Visualisation**
 1. [Free Body Diagram](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-visualization:-Free-body-Diagram)
