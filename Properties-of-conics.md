@@ -1,4 +1,4 @@
-![properties of conic -tool](https://user-images.githubusercontent.com/80441425/110773524-d7094380-8282-11eb-815b-a4360f831bb2.png)
+![properties of conic -tool](https://github.com/user-attachments/assets/df7d40d6-91d0-4f3c-b5f1-9dc49a78e029)
 
 You can find different specific conic properties like its center, foci, pole of line, polar of a point, tangents on it from  a point on it and from an external point, normals, etc.
 Like if you are given a curve and a point and you want to find the polar of this point wrt the given curve. Just 
