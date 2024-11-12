@@ -8,6 +8,8 @@ You can add optical sources like
 
 4. White ray: Achromatic ray passing through 2 points
 
+![Source](https://github.com/user-attachments/assets/caab5d78-837c-48a9-bcc4-7d5b66696b52)
+
 ![Adding Optical Sources SimPHY](https://user-images.githubusercontent.com/80441425/111022226-7cddbf00-83f7-11eb-965f-7135e4d38366.png)
 
 Click the triangle at the first icon of the optics toolbar to open the ray menu tool. Follow the instructions to create different types of rays given in the status-bar at  bottom. 
