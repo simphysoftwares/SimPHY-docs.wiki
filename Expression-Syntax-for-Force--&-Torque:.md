@@ -1,5 +1,6 @@
 
-![input syntax](https://user-images.githubusercontent.com/80441425/110942672-25d8db00-8360-11eb-938f-2dbbff70a161.png)
+<img width="640" alt="14" src="https://github.com/user-attachments/assets/6572ed4f-e598-4f49-873e-699d2b90c88c">
+
 
 Each component of force can be set as a valid mathematical expression with following allowed operators and variables,
 
