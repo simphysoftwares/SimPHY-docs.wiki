@@ -1,24 +1,20 @@
 
-**Body property controller**
+### Show/Hide Optical and Geometrical Objects
 
-You can also make properties of any object a function of the slider variable. Consider a block placed on top of an inclined plane and now we make friction a function of the slider variable  a (friction coefficient in this example = a/5)  .
+Create Optical surface like mirror, lens or even a ray. Enter checkbox's name in the visible section from the Property Panel.
+You can control visibility of Geometrical shapes in a similar manner. 
 
-![body property](https://github.com/simphysoftwares/SimPHY-docs/blob/main/MAking%20simulation%20interactive/6-%20body%20property%20controller.gif)
+Watch the video below to understand better.
 
-
-
-
-
+https://youtu.be/VRPfZu4mY2s
 
 
-**Body toggle controller**
 
-You can write any Boolean function (if output of that function = 0 , then false else 1 , easiest possible is a checkbox if checked then true else false ) for controlling  the toggle properties of the body.
+### Access Body Toggle Controller
 
+You can write any Boolean function (if output of that function = 0, then false else 1, easiest possible is a checkbox if checked then true else false) for controlling  the toggle properties of the body.
 
-![body toggle](https://github.com/simphysoftwares/SimPHY-docs/blob/main/MAking%20simulation%20interactive/7--body%20toggle%20controller.gif)
-
-
+https://youtu.be/9Qr0Khu0Sao
 
 
 
