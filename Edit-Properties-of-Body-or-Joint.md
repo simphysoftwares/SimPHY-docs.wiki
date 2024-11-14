@@ -6,4 +6,4 @@ You can change them from the Properties Panel which can be accessed by clicking 
 
 And here's a brief demonstration on how to edit these properties for a body and a joint.
 
-[![Making Basic Bodies](https://github.com/user-attachments/assets/8403ec2b-f4a4-433a-ab3f-0f484b5cb779)](https://youtu.be/Oz3AOWYHnB8)
+[![Making Basic Bodies](https://github.com/user-attachments/assets/9e270cc7-ddfd-4452-a925-cc2fe4acd62c)](https://youtu.be/Oz3AOWYHnB8)
