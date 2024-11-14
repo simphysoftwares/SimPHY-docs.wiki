@@ -1,27 +1,19 @@
-**Use slider to make variable function**
+### Create a Variable Function
+
 1. Add a slider 
 2. Draw a function dependent of the slider variable 
-![slider image](https://github.com/simphysoftwares/SimPHY-docs/blob/main/MAking%20simulation%20interactive/3-%20using%20slider.gif)
 
 
+### Applying Forces
 
-**Applying force as a function of slider variable**
-1. Make objects that you want to work with in the working area.
+1. Add Slider
+2. Apply force on a body from **Visualization** menu.
 
+https://youtu.be/jVs4O13F5AA
 
-2. Apply forces on the object by 
-   a. Right click on that object 
-   b. Choose Action 
-   c. Choose Apply Force at a point
+### Change Body Property
 
-![apply point force](https://github.com/simphysoftwares/SimPHY-docs/blob/main/MAking%20simulation%20interactive/4%20-%20apply%20force%20to%20a%20point.png)
+1. Add Slider
+2. Enter sliders name in the body property you want to control.
 
-
-
-
-
-For example shown in the GIF , force applied = **a*sin(pi*T)**
-
-![SHM block](https://github.com/simphysoftwares/SimPHY-docs/blob/main/MAking%20simulation%20interactive/5.%20SHM%20demo.gif)
-
-
+https://youtu.be/wykOlwC-G7w
