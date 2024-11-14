@@ -1,5 +1,5 @@
 1. Right click on the canvas/World
-2. Hover over ADD WIDGET 
+2. Hover over Add Widget 
 3. Select Add Slider or Checkbox as per your choice.
 
 <img width="308" alt="Screenshot 2024-11-09 at 6 44 28 PM" src="https://github.com/user-attachments/assets/f137574c-d350-41da-b3fd-c4292406281e">
