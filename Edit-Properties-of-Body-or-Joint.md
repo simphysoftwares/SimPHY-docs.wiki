@@ -6,3 +6,4 @@ You can change them from the Properties Panel which can be accessed by clicking 
 
 And here's a brief demonstration on how to edit these properties for a body and a joint.
 
+https://youtu.be/Oz3AOWYHnB8
