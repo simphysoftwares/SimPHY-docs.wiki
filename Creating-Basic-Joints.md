@@ -18,4 +18,5 @@ To create joints open the Joints toolbar and then select any joint you want to a
 
  See the below videos to understand how to construct basic joints and how end points are selected automatically while making simulations. 
 
-[![Basic Joints](https://github.com/user-attachments/assets/9dfa571f-1e9d-49da-8feb-f21e346ef5f4)](https://youtu.be/T1ZqYSCutgc)
+[![Basic Joints](https://github.com/user-attachments/assets/95bd28f9-6c1c-4505-a0ab-c960c04a6007)](https://youtu.be/T1ZqYSCutgc)
+
