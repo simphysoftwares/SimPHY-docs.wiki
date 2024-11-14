@@ -20,7 +20,7 @@
 3. [Camera and Graph tool](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Camera-and-Graph)
 
 **Making Simulations Interactive**
-1. [Adding sliders and checkbox](https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-sliders-and-Checkboxes)
+1. [Adding Sliders and checkbox](https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-Sliders-and-Checkboxes)
 2. [Using Slider](https://github.com/simphysoftwares/SimPHY-docs/wiki/Using-Sliders)
 3. [Body property and toggle controller](https://github.com/simphysoftwares/SimPHY-docs/wiki/Body-property-and-Toggle-controller)
 
