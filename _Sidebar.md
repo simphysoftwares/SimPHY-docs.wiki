@@ -15,7 +15,7 @@
 12. [Editing world UI](https://github.com/simphysoftwares/SimPHY-docs/wiki/Changing-World-UI)
 
 **Basic Visualisation**
-1. [Free Body Diagram](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-visualization:-Free-body-Diagram)
+1. [Free Body Diagram](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization-:-Free-Body-Diagram)
 2. [Tracer](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Tracer)
 3. [Camera and Graph tool](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Camera-and-Graph)
 
