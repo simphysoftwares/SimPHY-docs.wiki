@@ -18,7 +18,8 @@ Watch the video below to see how you can show/hide toolbars and Property Panel, 
 
 Note: Instructions to create objects from Mechanics and Circuit module appear on the bottom-right whereas for Optics and Geometry objects, they are shown in the Status bar.
 
-[![Changing World UI](https://github.com/user-attachments/assets/2776e79f-ebba-42df-b4a7-bade6c9ffc09)](https://youtu.be/78eMCyCXCOE)
+[![Changing World UI](https://github.com/user-attachments/assets/8392fe86-f3ee-4d5e-8932-53499ba87a68)](https://youtu.be/78eMCyCXCOE)
+
 
 # Keyboard Controls and Shortcuts
 
