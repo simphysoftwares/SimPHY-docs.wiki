@@ -5,17 +5,17 @@ Welcome to our Wiki, a place for comprehensive documentation on all the SimPHY t
 ## Getting Started With SimPHY
 SimPHY is top of the line physics simulation software. It is easy to use and can make learning a fun and engaging activity.
 1. [Introduction to SimPHY](https://github.com/simphysoftwares/SimPHY-docs/wiki/Introduction-to-SimPHY)
-2. [Working Environment](https://github.com/simphysoftwares/SimPHY-docs/wiki/Working-Environment)
-3. [Navigation Panel and buttons](https://github.com/simphysoftwares/SimPHY-docs/wiki/Navigation-Panel-and-Buttons)
-4. [Opening Mechanics Module](https://github.com/simphysoftwares/SimPHY-docs/wiki/Opening-Mechanics-Module)
-5. [Creating bodies: Basic](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Different-Bodies)
-6. [Creating Joints: Basic](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Basic-Joints)
-7. [Creating Miscellaneous Joints](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Misc-Joints)
-8. [Creating Miscellaneous Bodies](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Advanced-Bodies)
-9. [Body Properties and Grid Functioning](https://github.com/simphysoftwares/SimPHY-docs/wiki/Showing-Body-Properties-and-Grid-functioning)
-10. [Opening Object property editor](https://github.com/simphysoftwares/SimPHY-docs/wiki/Opening-Object-Property-Editor-to-edit-body-and-Joints)
+2. [Welcome Screen](https://github.com/simphysoftwares/SimPHY-docs/wiki/Welcome-Screen)
+3. [Working Environment](https://github.com/simphysoftwares/SimPHY-docs/wiki/Working-Environment)
+4. [Navigation Panel and buttons](https://github.com/simphysoftwares/SimPHY-docs/wiki/Navigation-Panel-and-Buttons)
+5. [Opening Mechanics Module](https://github.com/simphysoftwares/SimPHY-docs/wiki/Opening-Mechanics-Module)
+6. [Creating bodies: Basic](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Different-Bodies)
+7. [Creating Joints: Basic](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Basic-Joints)
+8. [Creating Miscellaneous Joints](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Misc-Joints)
+9. [Creating Miscellaneous Bodies](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Advanced-Bodies)
+10. [Edit Properties of Body or Joint](https://github.com/simphysoftwares/SimPHY-docs/wiki/Edit-Properties-of-Body-or-Joint)
 11. [Creating First simulation](https://github.com/simphysoftwares/SimPHY-docs/wiki/Create-your-first-simulation)
-12. [Editing world UI](https://github.com/simphysoftwares/SimPHY-docs/wiki/Changing-interface,-gravity,-Showing-force-diagram)
+12. [Editing world UI](https://github.com/simphysoftwares/SimPHY-docs/wiki/Changing-World-UI)
 
 
 ## Basic Visualization Tools
