@@ -13,5 +13,6 @@ We can input any curve by selecting 'Curve From Points' and Text body by selecti
 3. **Making bodies from imported images:**
 We will take this part in detail over making simulations interactive and visually appealing later. But the video below will see in brief about how imported images can be imposed over any body, or how we can cut and make body of desired shape directly from image.
 
-[![Advanced Bodies](https://github.com/user-attachments/assets/37b05257-68df-47a1-8634-c67c38222b46)](https://youtu.be/tgf7VKpRzKA)
+[![Advanced Bodies](https://github.com/user-attachments/assets/79f44559-302a-4dae-b116-b3a75367b259)](https://youtu.be/tgf7VKpRzKA)
+
 
