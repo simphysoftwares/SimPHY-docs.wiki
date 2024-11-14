@@ -4,7 +4,7 @@ SimPHY's camera feature in the Visualization toolbar allows you to change the fr
 
 Watch the video below to see it in action!
 
-[![Camera tool](https://github.com/user-attachments/assets/b91bd462-5fb6-4a6f-97af-636229287204)](https://youtu.be/KhRW_90kvjM)
+[![Camera tool](https://github.com/user-attachments/assets/b90be21f-be0e-412f-a94b-dd9782fe1166)](https://youtu.be/KhRW_90kvjM)
 
 
 **Graph**
@@ -13,5 +13,5 @@ Our graph plotter tool makes it easy to plot graphs using real-time data, provid
 
 Watch the video below to see it in action!
 
-[![Graph Tool](https://github.com/user-attachments/assets/dbfbffd3-3c1c-48db-a6b4-f525ab7ea51d)](https://youtu.be/mtRiXeQBndE)
+[![Graph Tool](https://github.com/user-attachments/assets/0289e83c-233d-46cd-943c-312b565fd43d)](https://youtu.be/mtRiXeQBndE)
 
