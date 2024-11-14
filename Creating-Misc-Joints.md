@@ -8,7 +8,6 @@
 
 Here is a video demonstrating how to add the above joints including the subtle difference between wheel joint and hinge joint.
 
-[![Hinge vs Wheel Joint](https://github.com/user-attachments/assets/963f2587-c1ca-4ed5-a089-1ccceaaecfa9)](https://youtu.be/lDS9nvm0t9c)
-
+[![Hinge vs Wheel Joint](https://github.com/user-attachments/assets/03f05711-9732-482b-adf2-151ffb7727ba)](https://youtu.be/lDS9nvm0t9c)
 
 
