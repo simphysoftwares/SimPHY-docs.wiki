@@ -26,7 +26,7 @@ Here’s a snapshot of SimPHY’s Mechanics module, which supports simulations a
 
 Here is a small video covering all above subtopics in a single highly interactive simulation:
 
-[![NLM](https://github.com/user-attachments/assets/710a4f8b-50c1-4968-823d-82c4e4123c97)](https://youtu.be/d_Zr11o0MPs)
+[![NLM](https://github.com/user-attachments/assets/fe135618-75bc-4ef4-b898-034901cd89f3)](https://youtu.be/d_Zr11o0MPs)
 
 
  1 (d). **Centre of mass**
@@ -41,7 +41,7 @@ For example, the center of mass is the point where a force can be applied to pro
 
 Here are examples showing how SimPHY simulations make these concepts easier for students to visualize.
 
-[![COM](https://github.com/user-attachments/assets/01d20734-1579-4dbf-91d5-9bc3de3c60d1)](https://youtu.be/py2a2g2dgt8)
+[![COM](https://github.com/user-attachments/assets/d632eddd-0066-4a56-bdb0-d35036923b10)](https://youtu.be/py2a2g2dgt8)
 
 
  1 (g). **Rotation**
@@ -52,7 +52,7 @@ These two subtopics are often considered the toughest in Physics—but not anymo
 
 Explore this conceptually challenging simulation and see why SimPHY is the best way to learn Physics.
            
-[![WPE Rotation](https://github.com/user-attachments/assets/fe9ad677-725e-42d9-83cd-d0368cc2c896)](https://youtu.be/NDGcR2YuA7Q)
+[![WPE Rotation](https://github.com/user-attachments/assets/91e060b9-2e08-42a2-9dfd-5bcd890c3123)](https://youtu.be/NDGcR2YuA7Q)
 
 
 
@@ -75,7 +75,7 @@ Here's a quick look at SimPHY's CIRCUIT MODULE which offers comprehensive covera
 
 A quick demonstration showcasing the ease-of-use of the Circuit Module:
 
-[![Circuit demo](https://github.com/user-attachments/assets/b9c2fb3e-d9ef-4fff-a2f7-07f427899841)](https://youtu.be/3FzFIzhKVQQ)
+[![Circuit demo](https://github.com/user-attachments/assets/79661ef2-3a1a-41c4-8364-23aabdd707a4)](https://youtu.be/3FzFIzhKVQQ)
 
 
 
@@ -97,8 +97,7 @@ OPTICS MODULE provides comprehensive coverage of Ray Optics, allowing you to cre
 
 A brief video demonstrating its working and how to create optics simulations:
 
-[![Optics Demo](https://github.com/user-attachments/assets/11a4cef5-8040-469a-b62e-593b16ed353d)](https://youtu.be/rHkbVuMp1lc)
-
+[![Optics Demo](https://github.com/user-attachments/assets/07fdc819-e080-49cd-8c7e-86e74ba5b94d)](https://youtu.be/rHkbVuMp1lc)
 
 
 # 4. **Lab Experiments**
@@ -109,14 +108,13 @@ Here is small video of Physics Experiments on,
 1. Measurement devices like Vernier Callipers and Micrometer
 2. Experiment to find focal length using OPTICAL BENCH
 
-[![Experimentation](https://github.com/user-attachments/assets/4a001467-6cd2-4442-a753-af68340ddc07)](https://youtu.be/8yuRzIT0xT8)
+[![Experimentation](https://github.com/user-attachments/assets/6def2185-a9c1-429c-b3b4-46d31d1c8c7c)](https://youtu.be/8yuRzIT0xT8)
+
 
 # 5. **Electrodynamics**
 Most 2D electrostatics, electrodynamics and magnetism simulations does not require coding as we have easy option to create any field (like electric fields and magnetic field in this case) and give charge to any body. More advanced and complex and 3D simulations can be made by coding in script editor of SimPHY, which will be discussed and documented after simpler creations are learnt.
 
-[![Electrostatics](https://github.com/user-attachments/assets/b335276c-3bab-4f3e-aac8-923a8d67f321)](https://youtu.be/YBAYj14hgzU)
-
-
+[![Electrostatics](https://github.com/user-attachments/assets/e475c135-da1d-4d05-8afa-65754f237707)](https://youtu.be/YBAYj14hgzU)
 
 
 # 6. **Other topics (Coding based)**
@@ -139,21 +137,21 @@ Some of such topics whose simulations can be created using coding, or can be ask
 
 These simulations are great to visualize mechanical waves, transverse/longitudinal waves and their properties, interference, Wave Optics, Polarization, Diffraction, Young Double Slit Experiment (YDSE), WaveFronts, sound waves, Doppler's effect, sonic boom.
 
-[![Waves](https://github.com/user-attachments/assets/2afae493-b636-4111-b134-2a34cf2e545b)](https://youtu.be/iTghDxF_OPc)
+[![Waves](https://github.com/user-attachments/assets/2823d843-30a3-4cf3-8905-897bcedcd781)](https://youtu.be/iTghDxF_OPc)
 
 
 6 (b). **Modern Physics:**
 
 Have a look at PhotoElectric Effect Simulation on SimPHY to get an idea of how useful these pre-made simulations are,
 
-[![Modern Physics](https://github.com/user-attachments/assets/d1fd501b-895b-4cd2-9e9c-5eaa23b68fa5)](https://youtu.be/B4yUah5gY-I)
+[![Modern Physics](https://github.com/user-attachments/assets/9548a221-8d15-40b7-a20d-fb321c8c29fa)](https://youtu.be/B4yUah5gY-I)
 
 
 6 (c). **Magnetism**
 
 Since magnetism and electrodynamics is by default mostly 3D visualization like Homopolar motor, bending of charges perpendicular to surface, magnetic field lines inside solenoid, toroid etc. all such visualizations are very easy on SimPHY and its associated simulation bundle
 
-[![Magnetism](https://github.com/user-attachments/assets/4bd9fafc-89e5-49b2-8620-421ae8a71328)](https://youtu.be/Gc6n0B1pBAw)
+[![Magnetism](https://github.com/user-attachments/assets/1a2eaecd-f52d-43c9-a6f7-f5d77d4278c6)](https://youtu.be/Gc6n0B1pBAw)
 
 
 6 (d). **Thermodynamics**
@@ -166,7 +164,7 @@ Since magnetism and electrodynamics is by default mostly 3D visualization like H
 
 All these topics can also be felt easier to understand with use of simulations like the one shown in video below,
 
-[![Fluid](https://github.com/user-attachments/assets/f2fc8635-08d3-40ac-a8ef-2d0a014ecd95)](https://youtu.be/eXQi8gjTBV4)
+[![Fluid](https://github.com/user-attachments/assets/f968844c-9ae9-4f3f-ad23-c2e0f8d81593)](https://youtu.be/eXQi8gjTBV4)
 
 
 # 7. **Geometry Module**
