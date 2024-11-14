@@ -22,7 +22,7 @@
 **Making Simulations Interactive**
 1. [Adding Sliders and checkbox](https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-Sliders-and-Checkboxes)
 2. [Using Slider](https://github.com/simphysoftwares/SimPHY-docs/wiki/Using-Sliders)
-3. [Body property and toggle controller](https://github.com/simphysoftwares/SimPHY-docs/wiki/Body-property-and-Toggle-controller)
+3. [Using Checkboxes](https://github.com/simphysoftwares/SimPHY-docs/wiki/Using-Checkboxes)
 
 **Adding Forces and Fields**
 1. [How to apply Force](https://github.com/simphysoftwares/SimPHY-docs/wiki/How-to-apply-force)
