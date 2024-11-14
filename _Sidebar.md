@@ -6,7 +6,7 @@
 3. [Working Environment](https://github.com/simphysoftwares/SimPHY-docs/wiki/Working-Environment)
 4. [Navigation Panel](https://github.com/simphysoftwares/SimPHY-docs/wiki/Navigation-Panel)
 5. [Opening Mechanics Module](https://github.com/simphysoftwares/SimPHY-docs/wiki/Opening-Mechanics-Module)
-6. [Creating bodies: Basic](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Different-Bodies)
+6. [Creating Bodies: Basic](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Different-Bodies)
 7. [Creating Joints: Basic](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Basic-Joints)
 8. [Creating Miscellaneous Joints](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Misc-Joints)
 9. [Creating Miscellaneous Bodies](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Advanced-Bodies)
