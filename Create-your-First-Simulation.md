@@ -8,7 +8,7 @@ Let's create a simulation to understand what Simple Harmonic Motion is.
 6. Click ‘Play Simulation’ to see the motion as below. 
 7. You can decrease the simulation speed to view the motion better. 
 
-[![Creating First Simulation](https://github.com/user-attachments/assets/1f785cd3-7089-4e21-b6b0-ea1a642e0a15)](https://youtu.be/JSP9NY_fyd0)
+[![Creating First Simulation](https://github.com/user-attachments/assets/5b5b3f4f-3526-46eb-84ec-eb80612a9e22)](https://youtu.be/JSP9NY_fyd0)
 
 
 
