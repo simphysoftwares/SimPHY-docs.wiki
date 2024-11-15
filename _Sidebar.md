@@ -36,7 +36,7 @@
 <li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/1.-INTRODUCTION-AND-OVERVIEW" >Introduction and Overview</a></li>
 <li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/2.-----MAKING-AND-EDITING-ELEMENTS" >Creating and editing elements</a></li>
 <li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/3.-USING-SWITCHES" >Using Switches</a></li>
-<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/4.-Measurement-and-Assigning-Values" >Measurement and assigning values</a></li>
+<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/4.-Measurement-and-Assigning-Values" >Measurement and Assigning Values</a></li>
 <li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/5.---Potentiometer-and-Bulb" >Potentiometer and Bulb</a></li>
 <li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/6.---Measuring-Alternating-Current" >Measuring Alternating Current</a></li>
 <li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/7.---LOGIC-GATES" >Logic Gates</a></li>
