@@ -28,7 +28,7 @@
 1. [How to apply Force](https://github.com/simphysoftwares/SimPHY-docs/wiki/How-to-apply-force)
 2. [Point of Application of Force](https://github.com/simphysoftwares/SimPHY-docs/wiki/Point-of-application-of-force)
 3. [Apply torque and Remove force or torque](https://github.com/simphysoftwares/SimPHY-docs/wiki/Apply-torque-and-Remove-force-or-torque)
-4. [Syntax for force or torque](https://github.com/simphysoftwares/SimPHY-docs/wiki/Expression-Syntax-for-force--torque:)
+4. [Syntax for force or torque](https://github.com/simphysoftwares/SimPHY-docs/wiki/Expression-Syntax-for-Force--&-Torque:)
 5. [Field Forces](https://github.com/simphysoftwares/SimPHY-docs/wiki/Field-Forces)
 
 <details><summary>Circuit Module</summary>
