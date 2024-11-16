@@ -47,7 +47,7 @@
 <ul>
 <li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/How-to-open-optics-simulation-tool-in-SimPHY">How to open Optic simulation tool</a></li>
 <li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-Optical-sources" >Adding Optical sources</a></li>
-<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-Ideal-Optical-Devices" >Adding IdeaL Optical devices</a></li>
+<li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-Ideal-Optical-Devices" >Adding Ideal Optical devices</a></li>
 <li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/How-to-show-Images" >How to view Images</a></li>
 <li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-arbitrary-surface" >Creating Arbitrary Surface </a></li>
 <li><a href="https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-an-Interactive-Optics-simulation-:-A-telescope" >Creating an Interactive Optics simulation :A telescope </a></li>
