@@ -7,7 +7,6 @@ The toolbar consists of 4 sections;
 3. Real Devices: Arbitrary surface creation tools to create prism etc
 4. Observer and blocker
 
-![Introduction Optics SimPHY](https://user-images.githubusercontent.com/80441425/110960851-3182cc80-8375-11eb-8996-ff727a4d3ced.gif)
 ![OPTICS MODULE](https://github.com/user-attachments/assets/9dba9932-2ed9-41c6-8963-80a5536237ef)
 
 
