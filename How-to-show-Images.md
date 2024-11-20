@@ -1,15 +1,14 @@
-There two ways to see images formed by any lens, mirror or surface
+There are two ways to see images formed by any lens, mirror or surface:
 1. Click on the “Show Image” check box in the property table of any mirror/lens.
 2. Add observer- It will act as a human eye and will plot the exact point of image of the rays incident to it.
 
-![Showing Images SimPHY](https://user-images.githubusercontent.com/80441425/110778994-0e7aee80-8289-11eb-9681-ee154f617e36.png)
+<img width="620" alt="Screenshot 2024-11-16 at 11 19 25 AM" src="https://github.com/user-attachments/assets/7520dfa5-a908-4724-a692-2091a31e6542">
 
-**Note:** You can completely block images by using the blocker tool
+**Note:** You can completely block images by using the blocker tool.
 
 Example to view images: 
 
-
-![Showing Images Gif SimPHY](https://user-images.githubusercontent.com/80441425/110779024-189ced00-8289-11eb-9420-50a3d4fdfb80.gif)
+[![Showing Images](https://github.com/user-attachments/assets/3d7607c5-e62e-444c-b7b3-98a513bc3101)](https://youtu.be/jqvEUcsLqyA)
 
 Here it shows both the ways of viewing an image.
 
