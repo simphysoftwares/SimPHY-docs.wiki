@@ -1,4 +1,4 @@
-![measuring tool location](https://github.com/user-attachments/assets/78e51660-d2cb-4ace-9418-736f90faa02a)
+![measuring tool location](https://github.com/user-attachments/assets/615e7ef5-3317-460c-b7a9-38e7c15812d7)
 
 
 Using this tool menu one can 
