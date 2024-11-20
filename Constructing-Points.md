@@ -15,6 +15,6 @@ The following types of points can be constructed from these tools
                                  
 Let's look at the small video below to get a brief idea
 
-[![Points](https://github.com/user-attachments/assets/fe135618-75bc-4ef4-b898-034901cd89f3)](https://youtu.be/8IYHac4j7-g)
+[![Points](https://github.com/user-attachments/assets/4160d56e-3b3f-4051-9753-741d1c1b8ac6)](https://youtu.be/8IYHac4j7-g)
 
 
