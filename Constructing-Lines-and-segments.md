@@ -6,5 +6,6 @@ From here you can draw different forms of lines and rays, just follow the guidel
 
 Below GIF illustrates how to draw Lines from two points, Line segment AC, Angle Bisectors of two given lines and tangent to any curve. 
 
-![line-tool-demo](https://user-images.githubusercontent.com/80441425/110762651-0d40c600-8277-11eb-8416-a85238f130f6.gif)
+
+[![Lines](https://github.com/user-attachments/assets/8b8d76aa-a861-4652-891f-d6e03634f4a9)](https://youtu.be/19X3ARrXY-c)
 
