@@ -15,7 +15,7 @@ Click the triangle at the first icon of the optics toolbar to open the ray menu 
 
 In below video you can see how a ray, beam, point source and a white light ray is constructed.
 
-[![Rays](https://github.com/user-attachments/assets/fe135618-75bc-4ef4-b898-034901cd89f3)](https://youtu.be/Mhx73dVGoRg)
+[![Rays](https://github.com/user-attachments/assets/7edf0a68-7c6a-48ac-b8fe-9c9b660100f2)](https://youtu.be/Mhx73dVGoRg)
 
 For eg - If you want to create a beam of light click the first point where the beam is gonna start, then click on the second point a beam will be formed. 
 
