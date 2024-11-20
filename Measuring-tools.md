@@ -1,9 +1,10 @@
-![measuring tool location](https://github.com/user-attachments/assets/240b231b-8e1e-496f-b971-4deceb8c553b)
+![measuring tool location](https://github.com/user-attachments/assets/78e51660-d2cb-4ace-9418-736f90faa02a)
+
 
 Using this tool menu one can 
 1. One can get information about any curve or point like equations or coordinates.
 2. Measure angle between any two lines.
-3.Measure length between any two points.
+3. Measure length between any two points.
 4. One can evaluate any expression and its result will be placed on a point on the world screen.
 
 
