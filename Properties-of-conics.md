@@ -5,7 +5,7 @@ Like if you are given a curve and a point and you want to find the polar of this
 1. Click on the curve on whose respect we want to create the polar
 2. Then click on the point which will act as a pole.
 
-![prop-of-conic-demo](https://user-images.githubusercontent.com/80441425/110774327-af66ab00-8283-11eb-9ad6-8f3bf42e1c33.gif)
+[![Properties of Conics](https://github.com/user-attachments/assets/4e65a89b-d838-4a8d-b8ed-c030770fb265)](https://youtu.be/JD1pKZ7B9pY)
 
 
 3. Here you can see how external tangents can be drawn to any conic, and how to find the pole of a conic wrt to a line.
