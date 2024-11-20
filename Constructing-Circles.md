@@ -3,7 +3,6 @@
 Use the above toolbar to create a circle by using different ways as shown.
 	            
 For example you can create a circle with a radius controlled by a slider using the steps shown below.
-![circle-tool-demo](https://user-images.githubusercontent.com/80441425/110763868-5a716780-8278-11eb-997c-501693cf1047.gif)
 
 Here initially a widget ‘a’ is created that controls the radius of the circle. Just put the value a when the radius of the circle is required. 
 
