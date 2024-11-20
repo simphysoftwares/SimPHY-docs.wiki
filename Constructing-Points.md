@@ -13,10 +13,8 @@ The following types of points can be constructed from these tools
 
 5. **Point from coordinates**-  just give the coordinates of a point and get it.
                                  
-Let's look at the small gif below to get a brief idea
+Let's look at the small video below to get a brief idea
 
-![point-tool-demo](https://user-images.githubusercontent.com/80441425/110761977-56dce100-8276-11eb-9700-2fb526c18bfa.gif)
+[![Points](https://github.com/user-attachments/assets/fe135618-75bc-4ef4-b898-034901cd89f3)](https://youtu.be/8IYHac4j7-g)
 
 
-
-Here C is a Free point which can be dragged anywhere in the world. But D is a point taken on the circle initially when it was created so it is always bound to move on the circle only. E is the midpoint of C and D so as we move D the position of E changes, always maintaining its constraint.
