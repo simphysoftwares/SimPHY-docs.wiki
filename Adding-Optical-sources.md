@@ -19,7 +19,7 @@ In below video you can see how a ray, beam, point source and a white light ray i
 
 For eg - If you want to create a beam of light click the first point where the beam is gonna start, then click on the second point a beam will be formed. 
 
-**Note:** if you choose the points on any axis or curve that point will be bound to move on that curve only.
+**Note:** If you choose the points on any axis or curve that point will be bound to move on that curve only.
 
 
 
