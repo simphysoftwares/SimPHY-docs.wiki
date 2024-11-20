@@ -1,3 +1,6 @@
+![Functions and curves](https://github.com/user-attachments/assets/240b231b-8e1e-496f-b971-4deceb8c553b)
+
+
 Simphy geometry also serves the purpose to learn and play with basic high school calculus with the help of dedicated tools to create explicit, piecewise, parametric and polar functions and letting user to find
 1. Drawing tangent and normals
 2. Point on curve
