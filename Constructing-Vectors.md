@@ -5,5 +5,4 @@ Creating vectors is very much similar to creating lines, select the desired vect
 
 Here, you can see how to form vectors from 2 points, parallel to a vector  and perpendicular to a vector, resultant and difference of a vector as well.
 
-![vectors-demo](https://user-images.githubusercontent.com/80441425/110763466-ecc53b80-8277-11eb-9344-6bbe86a478a7.gif)
-
+[![Vectors](https://github.com/user-attachments/assets/11eba4d5-aa08-42f7-803a-82ccc9fdac0a)](https://youtu.be/vTjm0MaUGK0)
