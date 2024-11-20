@@ -11,7 +11,7 @@ You can create an optical device like an ideal mirror or lens using this tool me
 
 **Note:** As soon as you add a lens a property table will open on the left hand side, you can edit the properties like show-axis, show focus, rays-color, change focal length (you can enter variable expression here as shown in below gif) by this property table.
 
-[![Ideal Surfaces](https://github.com/user-attachments/assets/fe135618-75bc-4ef4-b898-034901cd89f3)](https://youtu.be/bw9jvqI75Rg)
+[![Ideal Surfaces](https://github.com/user-attachments/assets/1730585f-60fd-4c33-b984-fe601f767172)](https://youtu.be/bw9jvqI75Rg)
 
 **Note:** If you want a concave mirror just make the focal length negative, in the same manner you can add ideal mirrors too.
 
