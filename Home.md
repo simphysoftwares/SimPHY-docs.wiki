@@ -7,9 +7,9 @@ SimPHY is top of the line physics simulation software. It is easy to use and can
 1. [Introduction to SimPHY](https://github.com/simphysoftwares/SimPHY-docs/wiki/Introduction-to-SimPHY)
 2. [Welcome Screen](https://github.com/simphysoftwares/SimPHY-docs/wiki/Welcome-Screen)
 3. [Working Environment](https://github.com/simphysoftwares/SimPHY-docs/wiki/Working-Environment)
-4. [Navigation Panel and buttons](https://github.com/simphysoftwares/SimPHY-docs/wiki/Navigation-Panel-and-Buttons)
+4. [Navigation Panel](https://github.com/simphysoftwares/SimPHY-docs/wiki/Navigation-Panel)
 5. [Opening Mechanics Module](https://github.com/simphysoftwares/SimPHY-docs/wiki/Opening-Mechanics-Module)
-6. [Creating bodies: Basic](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Different-Bodies)
+6. [Creating Bodies: Basic](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Different-Bodies)
 7. [Creating Joints: Basic](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Basic-Joints)
 8. [Creating Miscellaneous Joints](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Misc-Joints)
 9. [Creating Miscellaneous Bodies](https://github.com/simphysoftwares/SimPHY-docs/wiki/Creating-Advanced-Bodies)
@@ -20,24 +20,24 @@ SimPHY is top of the line physics simulation software. It is easy to use and can
 
 ## Basic Visualization Tools
 These tools help us understand the nature of interactions and results of any simulation. 
-1. [Free Body Diagram](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-visualization:-Free-body-Diagram)
-2. [Tracer and Ghosting](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Tracer-and-Ghosting)
+1. [Free Body Diagram](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization-:-Free-Body-Diagram)
+2. [Tracer](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Tracer)
 3. [Camera and Graph tool](https://github.com/simphysoftwares/SimPHY-docs/wiki/Basic-Visualization:-Camera-and-Graph)
 
 ## Making Simulations interactive
 To make simulations interactive Simphy is gui enabled and we can use sliders, checkbox, property controllers to play with simulation.
-1. [Adding sliders and Checkboxes](https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-sliders-and-Checkboxes)
-2. [Using sliders](https://github.com/simphysoftwares/SimPHY-docs/wiki/Using-Sliders)
-3. [Body property and toggle controller](https://github.com/simphysoftwares/SimPHY-docs/wiki/Body-property-and-Toggle-controller)
+1. [Adding Sliders and checkbox](https://github.com/simphysoftwares/SimPHY-docs/wiki/Adding-Sliders-and-Checkboxes)
+2. [Using Slider](https://github.com/simphysoftwares/SimPHY-docs/wiki/Using-Sliders)
+3. [Using Checkboxes](https://github.com/simphysoftwares/SimPHY-docs/wiki/Using-Checkboxes)
 
 
 ## Adding Forces and Fields
 Sometimes built in tools are not enough to simulate motion, for example to simulate harmonic oscillator with damping or to simulate forces oscillation, where we need external sinusoidal variable force. This can be achieved by applying a variable force on the body.
 
 1. [How to apply Force](https://github.com/simphysoftwares/SimPHY-docs/wiki/How-to-apply-force)
-2. [Point of Application of force](https://github.com/simphysoftwares/SimPHY-docs/wiki/Point-of-application-of-force)
+2. [Point of Application of Force](https://github.com/simphysoftwares/SimPHY-docs/wiki/Point-of-application-of-force)
 3. [Apply torque and Remove force or torque](https://github.com/simphysoftwares/SimPHY-docs/wiki/Apply-torque-and-Remove-force-or-torque)
-4. [Syntax for force or torque](https://github.com/simphysoftwares/SimPHY-docs/wiki/Expression-Syntax-for-force--torque:)
+4. [Syntax for force or torque](https://github.com/simphysoftwares/SimPHY-docs/wiki/Expression-Syntax-for-Force--&-Torque:)
 5. [Field Forces](https://github.com/simphysoftwares/SimPHY-docs/wiki/Field-Forces)
 
 
