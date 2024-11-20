@@ -10,24 +10,12 @@ You can add optical sources like
 
 ![Source](https://github.com/user-attachments/assets/caab5d78-837c-48a9-bcc4-7d5b66696b52)
 
-![Adding Optical Sources SimPHY](https://user-images.githubusercontent.com/80441425/111022226-7cddbf00-83f7-11eb-965f-7135e4d38366.png)
 
 Click the triangle at the first icon of the optics toolbar to open the ray menu tool. Follow the instructions to create different types of rays given in the status-bar at  bottom. 
 
+In below video you can see how a ray, beam, point source and a white light ray is constructed.
 
-
-
-
-
-
-
-
-
-
-In below GIF you can see how a ray, beam, point source and a white light ray is constructed.
-
-![Adding Optical Sources Gif SimPHY](https://user-images.githubusercontent.com/80441425/111022276-c29a8780-83f7-11eb-8809-689bcd05cb62.gif)
-
+[![Rays](https://github.com/user-attachments/assets/fe135618-75bc-4ef4-b898-034901cd89f3)](https://youtu.be/Mhx73dVGoRg)
 
 For eg - If you want to create a beam of light click the first point where the beam is gonna start, then click on the second point a beam will be formed. 
 
