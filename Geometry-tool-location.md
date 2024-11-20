@@ -10,4 +10,4 @@ Simphy geometry also serves the purpose to learn and play with basic high school
 4. Roots and intersection of curves 
 
 
-[![Geometry Demo](https://github.com/user-attachments/assets/f968844c-9ae9-4f3f-ad23-c2e0f8d81593)](https://youtu.be/0-IS8Nxz8ow)
+[![Geometry Demo](https://github.com/user-attachments/assets/b72e3542-14e7-40f0-9998-6e4f6ab0ed54)](https://youtu.be/0-IS8Nxz8ow)
