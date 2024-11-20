@@ -10,6 +10,7 @@ Using this tool menu one can
 
 Using Length as variable demo:
 
-![length-tool-demo](https://user-images.githubusercontent.com/80441425/110774810-361b8800-8284-11eb-9819-40c60c9597d3.gif)
+[![Properties of Conics](https://github.com/user-attachments/assets/d121cc37-64f8-487c-a615-fb4ff9278a66)](https://youtu.be/mV1AbDCczJ4)
+
 
 Note: the Length ‘L’ created in here can be taken as variable and can be used anywhere where variable input is allowed. Here the Length between C and D is L, and this variable is the radius of the circle. So as we change the length the radius of the circle automatically changes.
