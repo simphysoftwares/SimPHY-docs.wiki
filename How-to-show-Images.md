@@ -2,7 +2,8 @@ There are two ways to see images formed by any lens, mirror or surface:
 1. Click on the “Show Image” check box in the property table of any mirror/lens.
 2. Add observer- It will act as a human eye and will plot the exact point of image of the rays incident to it.
 
-<img width="620" alt="Screenshot 2024-11-16 at 11 19 25 AM" src="https://github.com/user-attachments/assets/7520dfa5-a908-4724-a692-2091a31e6542">
+<img width="620" alt="Screenshot 2024-11-16 at 11 19 25 AM" src="https://github.com/user-attachments/assets/4f1659c5-1ffd-4fc3-9e14-163e7830cc34">
+
 
 **Note:** You can completely block images by using the blocker tool.
 
