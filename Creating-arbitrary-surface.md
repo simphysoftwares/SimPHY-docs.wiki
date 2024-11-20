@@ -1,5 +1,5 @@
 
-![Creating Arbitrary Surfaces SimPHY](https://user-images.githubusercontent.com/80441425/110779116-2ce0ea00-8289-11eb-81b8-73936a89980d.png)
+![Creating Arbitrary Surfaces SimPHY](https://github.com/user-attachments/assets/eca5f49d-d0ae-42db-b9d4-32d91dfc5f0d)
 
 
 
