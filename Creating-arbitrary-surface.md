@@ -1,7 +1,5 @@
 
-![Creating Arbitrary Surfaces SimPHY](https://github.com/user-attachments/assets/eca5f49d-d0ae-42db-b9d4-32d91dfc5f0d)
-
-
+![Creating Arbitrary Surfaces SimPHY](https://github.com/user-attachments/assets/0e308ddc-abbf-4b98-90d9-a4f2d9ad4fc9)
 
 To create arbitrary surfaces
 1. Select the starting point of the surface lets say A.
